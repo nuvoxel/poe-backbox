@@ -17,7 +17,7 @@ routed or built yet.
 | Gap between the boards | 4.45 mm, set by the panel's standoffs | **About 5.3 mm**, set by the mated connector. A spacer of about 0.9 mm goes on each standoff |
 | Network jack | Right-angle, mid-board, facing 30 mm of board | **Vertical PoE jack**, cable plugs in from behind (LINK-PP LPJD1155BDNL, LCSC C49274797) |
 | USB-C | Fitted, but no plug can seat | **Removed.** Power is PoE, or 5 V on J7 |
-| J7 | 2 × 7 header | **Unchanged**: same part, position and pinout |
+| J7 | 2 × 7 header near one end | **Same part and the same signal on each pin, turned 180° and moved toward the middle**, so the J7 breakout sits behind the board instead of hanging below it |
 
 Why the connector changed: the panel's socket is a low, closed-bottom
 surface-mount part. Passing pins through our board into it made pin length and
@@ -29,6 +29,18 @@ the header on the back, which is what lets the outline shrink to the panel's.
 The spacer height is from datasheet figures (3.8 mm socket, 1.5 mm header base)
 and still needs checking with calipers on a real panel. Size it a few tenths
 taller than the fully seated height, so the spacers carry the board.
+
+### J7 and the breakout
+
+On Rev C the J7 breakout (r1.0, 70 × 29.5 mm) plugs on with its body running past
+the 40-pin edge. Rev E turns J7 through 180° and moves it so the same breakout
+lies wholly behind the board. Each pin keeps its signal, so the breakout works
+on both revisions; only where it ends up differs. Nothing located on Rev C's J7
+position.
+
+The breakout then covers about 70 × 30 mm of the back, roughly 11 mm above it.
+The PoE module and the network jack are taller than that and must sit outside
+that area.
 
 ### Keep clear on the panel side
 
