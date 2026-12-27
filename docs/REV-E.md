@@ -92,12 +92,12 @@ hold the cost. None of the Rev C faults needs them.
 ## Ordering
 
 - Turn flying-probe testing of the assembled board back on.
-- Keep "Confirm Parts Placement" on. It was on for Rev C, and the placement
-  file here has no rotation corrections built in, so JLC's engineers need to
-  check rotations again.
-- The PoE module (LCSC C5380106) is single-source with low stock. Buy spares.
-- The case, light guide and shelf mount change with the outline and the deeper
-  stack.
+- Keep "Confirm Parts Placement" on. The placement file now carries the
+  rotation fixes JLC made on the Rev C order (halo LEDs on the long edges and
+  the PHY), worked out from that order's before-and-after placement pictures.
+  The PoE module and U3 have turned 90 degrees since Rev C, so theirs follow
+  the same rule without having been seen. The header and bridge rectifiers on
+  the panel side have no Rev C reference at all.
 
 ## Checked against the datasheets
 
