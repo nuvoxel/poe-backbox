@@ -16,7 +16,7 @@ not order from these files.
 | Assembly | One side | **Two sides** |
 | 40-pin connector to the panel | Through-hole header pushed in from the back, hand-soldered on the panel side | **Surface-mount 2 × 20 header on the panel side**, 3 mm pin, 1.5 mm base (Liansheng PH-00695, LCSC C2685180) |
 | Gap between the boards | 4.45 mm, set by the panel's standoffs | **About 5.3 mm**, set by the mated connector. A spacer of about 0.9 mm goes on each standoff |
-| Network jack | Right-angle, mid-board, release tab trapped against the board | **Right-angle PoE jack with the release tab away from the board**, moved toward the button edge. Part not chosen yet; the draft uses Rev C's footprint as a stand-in |
+| Network jack | Right-angle, mid-board, release tab trapped against the board | **HanRun HR873168AE** (LCSC C19724783): right-angle, release tab away from the board, 10/100, PoE+. It brings out the raw PoE pairs, so two MB10F bridge rectifiers (LCSC C108823) sit between it and the PoE module |
 | USB-C | Fitted, but no plug can seat | **Removed.** Power is PoE, or 5 V on J7 |
 | J7 | 2 × 7 header near the 40-pin edge | **Same part, orientation and pinout, moved about 12 mm toward the middle**, so the J7 breakout sits behind the board instead of hanging below it |
 
@@ -90,4 +90,5 @@ hold the cost. None of the Rev C faults needs them.
 
 - Socket height and standoff height on one panel, for the spacer.
 - The speaker's thickness. About 4.3 mm fits under the board at this gap.
-- The vertical jack's body height and pin positions, from its drawing.
+- The new jack's footprint against its datasheet drawing, hole by hole, and the
+  bridge rectifier's pin numbering against its datasheet.
