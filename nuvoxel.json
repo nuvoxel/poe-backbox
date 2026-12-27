@@ -50,6 +50,10 @@
     {
       "label": "NuVoxel Panel",
       "url": "https://github.com/nuvoxel/panel"
+    },
+    {
+      "label": "NuVoxel Shelf",
+      "url": "https://github.com/nuvoxel/shelf"
     }
   ]
 }

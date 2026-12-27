@@ -64,12 +64,16 @@ side. Four M2.5 holes at 92.0 × 50.0 mm match the panel's standoffs.
 another path. Vendor 3D models are not included (see [NOTICE](NOTICE)), so some
 parts are missing from the 3D view and from regenerated renders and STEP files.
 
-## Firmware and enclosure
+## Projects that use it
 
 [MMKeypad](https://github.com/nuvoxel/MMKeypad), the wall-mount keypad, has
 firmware for the panel and an in-wall enclosure for
 [both Rev C and the Rev E draft](https://github.com/nuvoxel/MMKeypad/tree/main/hardware). [NuVoxel Panel](https://github.com/nuvoxel/panel) uses
 the same stack for workshop machines.
+
+[NuVoxel Shelf](https://github.com/nuvoxel/shelf) uses it as the controller for
+a smart filament rack. The J7 breakout, which takes in 5 V and has the sockets
+for the rack's bays and lights, belongs to that project.
 
 ## Safety
 
