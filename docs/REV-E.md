@@ -96,8 +96,12 @@ hold the cost. None of the Rev C faults needs them.
   rotation fixes JLC made on the Rev C order (halo LEDs on the long edges and
   the PHY), worked out from that order's before-and-after placement pictures.
   The PoE module and U3 have turned 90 degrees since Rev C, so theirs follow
-  the same rule without having been seen. The header and bridge rectifiers on
-  the panel side have no Rev C reference at all.
+  the same rule without having been seen. JLC's preview of this upload showed
+  the header a quarter turn off its pads; that is corrected in the file too,
+  but not re-checked in the preview.
+- JLC's quote for 10 boards on 2026-12-27, black, assembled both sides, with
+  flying-probe test: $41.90 boards + $287.59 assembly = $329.49 before
+  shipping, duty and tax. All 25 part lines matched and were in stock.
 
 ## Checked against the datasheets
 

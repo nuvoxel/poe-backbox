@@ -74,9 +74,8 @@ JLC_COLS = ('Designator', 'Val', 'Package', 'Mid X', 'Mid Y', 'Rotation', 'Layer
 # with the offset depending on the footprint. An angle goes anticlockwise in
 # JLC's bottom view.
 #
-# Footprints not listed get 0. Top-side parts are passed through unchanged:
-# rev C had none, so there is nothing to compare against. Keep "Confirm Parts
-# Placement" on when ordering; this only makes the preview start out closer.
+# Footprints not listed get 0. Keep "Confirm Parts Placement" on when
+# ordering; this only makes the preview start out closer.
 BOTTOM_OFFSET = (
     (re.compile(r'^LED-SMD_4P-L4\.0-W1\.6-L$'), 180),   # SK6812SIDE halo LEDs
     (re.compile(r'^CRYSTAL-SMD_4P-L3\.2-W2\.5'), 180),  # Y1
@@ -85,10 +84,18 @@ BOTTOM_OFFSET = (
     (re.compile(r'^SOT-23-6$'), 180),                    # rev-C D25; not on rev E
 )
 
+# Top side: only what JLC's preview of the rev-E upload showed (2026-12-27).
+# The 2x20 header came out a quarter turn off its pads; the bridge rectifiers
+# sat correctly.
+TOP_OFFSET = (
+    (re.compile(r'^HDR-SMD_2x20_P2\.54_PH-00695$'), 90),  # J1
+)
+
 def jlc_rotation(package, rot, layer):
     k = float(rot) % 360
     if layer != 'Bottom':
-        return k
+        off = next((o for rx, o in TOP_OFFSET if rx.search(package)), 0)
+        return (k + off) % 360
     off = next((o for rx, o in BOTTOM_OFFSET if rx.search(package)), 0)
     return (off - k) % 360
 
