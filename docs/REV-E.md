@@ -92,6 +92,9 @@ hold the cost. None of the Rev C faults needs them.
 ## Ordering
 
 - Turn flying-probe testing of the assembled board back on.
+- Keep "Confirm Parts Placement" on. It was on for Rev C, and the placement
+  file here has no rotation corrections built in, so JLC's engineers need to
+  check rotations again.
 - The PoE module (LCSC C5380106) is single-source with low stock. Buy spares.
 - The case, light guide and shelf mount change with the outline and the deeper
   stack.
