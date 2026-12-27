@@ -43,7 +43,7 @@ side. Four M2.5 holes at 92.0 × 50.0 mm match the panel's standoffs.
 |---|---|
 | Rev C | Built and brought up in September 2026. PoE and Ethernet work together over one cable (100 Mbit/s full duplex) with the firmware fix described in the known issues. |
 | **Rev D** | **These files.** Rev C with the south edge moved in 1.7 mm to fit the case. Not fabricated. |
-| Rev E | Planned. The change list is [docs/KNOWN-ISSUES.md](docs/KNOWN-ISSUES.md). |
+| Rev E | In design, not fabricated. The draft is in [pull request 3](https://github.com/nuvoxel/poe-backbox/pull/3); the faults it fixes are in [docs/KNOWN-ISSUES.md](docs/KNOWN-ISSUES.md). |
 
 ## Files
 
@@ -57,7 +57,7 @@ side. Four M2.5 holes at 92.0 × 50.0 mm match the panel's standoffs.
 | `docs/PINOUT.md` | J1, J6 and J7, pin by pin |
 | `docs/KNOWN-ISSUES.md` | Faults found on Rev C, and what Rev E changes |
 | `docs/BRINGUP.md` | How to test a new board safely |
-| `docs/schematic.pdf` | The schematic as a PDF. Written by `gen-fab.sh`; not exported yet, so it is missing until the next run |
+| `docs/parts.csv` | The parts list by name and quantity, for people. `fab/backbox-poe-BOM.csv` is the one for JLCPCB |
 | `gen-fab.sh` | Regenerates `fab/`, the renders and the CAD exports |
 
 `gen-fab.sh` uses `kicad-cli` from the macOS KiCad app; set `KICAD_CLI` to use
@@ -66,8 +66,9 @@ parts are missing from the 3D view and from regenerated renders and STEP files.
 
 ## Firmware and enclosure
 
-[MMKeypad](https://github.com/nuvoxel/MMKeypad) has firmware for the panel and
-the in-wall enclosure. [NuVoxel Panel](https://github.com/nuvoxel/panel) uses
+[MMKeypad](https://github.com/nuvoxel/MMKeypad), the wall-mount keypad, has
+firmware for the panel and an in-wall enclosure for
+[both Rev C and the Rev E draft](https://github.com/nuvoxel/MMKeypad/tree/main/hardware). [NuVoxel Panel](https://github.com/nuvoxel/panel) uses
 the same stack for workshop machines.
 
 ## Safety
