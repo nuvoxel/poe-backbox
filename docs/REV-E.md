@@ -42,6 +42,12 @@ The breakout rides about 11 mm above the back. The PoE module and the network
 jack are taller than that, so they sit in a strip along the button edge, clear
 of it.
 
+### Keep clear on the back, for the light guide
+
+A band 5 mm wide around the whole edge holds only the halo LEDs, so a light
+guide can lie flat against the board there. The LEDs reach 3.7 mm in from the
+edge. Nothing taller than a small passive sits in front of the network jack.
+
 ### Keep clear on the panel side
 
 Parts and through-hole pins on our panel-facing side must stay off:
