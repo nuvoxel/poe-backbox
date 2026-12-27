@@ -39,7 +39,7 @@
 	(fp_line (start 2.40 1.92) (end -2.40 1.92) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -2.40 1.92) (end -2.40 -1.92) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -2.40 -1.92) (end 2.40 -1.92) (layer F.CrtYd) (width 0.05))
-	(model "/Users/mdeluca/git/MMKeypad/hardware/backbox-poe/jlclib.3dshapes/MBF_L4.8-W3.9-H1.4-LS6.8-P2.50.wrl"
+	(model "${KIPRJMOD}/jlclib.3dshapes/MBF_L4.8-W3.9-H1.4-LS6.8-P2.50.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 180))

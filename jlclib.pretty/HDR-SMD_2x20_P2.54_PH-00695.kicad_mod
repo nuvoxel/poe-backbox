@@ -2037,7 +2037,7 @@
 		(uuid "c030963e-88fe-4bd0-aedd-dab5add75241")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x20_P2.54mm_Vertical_SMD.step"
+	(model "${KIPRJMOD}/jlclib.3dshapes/HDR-SMD_40P-P2.54-M-LS-2X20P.wrl"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -2045,7 +2045,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+				(xyz 0 0 90)
 		)
 	)
 )

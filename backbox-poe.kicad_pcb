@@ -501,7 +501,7 @@
 			(uuid "ed494a45-8c56-4400-8912-be30fa7038ac")
 		)
 		(embedded_fonts no)
-		(model "/Users/mdeluca/git/MMKeypad/hardware/backbox-poe/jlclib.3dshapes/MBF_L4.8-W3.9-H1.4-LS6.8-P2.50.wrl"
+		(model "${KIPRJMOD}/jlclib.3dshapes/MBF_L4.8-W3.9-H1.4-LS6.8-P2.50.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2650,7 +2650,7 @@
 			(uuid "c030963e-88fe-4bd0-aedd-dab5add75241")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x20_P2.54mm_Vertical_SMD.step"
+		(model "${KIPRJMOD}/jlclib.3dshapes/HDR-SMD_40P-P2.54-M-LS-2X20P.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2658,7 +2658,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 90)
 			)
 		)
 	)
@@ -3001,7 +3001,7 @@
 			(uuid "2c6e6a77-0c57-4424-a72a-1c9b4191745d")
 		)
 		(embedded_fonts no)
-		(model "/Users/mdeluca/git/MMKeypad/hardware/backbox-poe/jlclib.3dshapes/MBF_L4.8-W3.9-H1.4-LS6.8-P2.50.wrl"
+		(model "${KIPRJMOD}/jlclib.3dshapes/MBF_L4.8-W3.9-H1.4-LS6.8-P2.50.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6558,7 +6558,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "5.1k"
 			(at 0 -1.43 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -6608,7 +6608,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part" "C25804"
+		(property "LCSC Part" "C23186"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)

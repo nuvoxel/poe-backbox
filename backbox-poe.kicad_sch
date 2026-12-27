@@ -11575,7 +11575,7 @@
       (effects
         (font
           (size 1.27 1.27)) (justify left)))
-    (property "Value" "10k"
+    (property "Value" "5.1k"
       (at 233.60 98.22 90)
       (effects
         (font
@@ -11592,7 +11592,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC Part" "C25804"
+    (property "LCSC Part" "C23186"
       (at 232.41 101.60 0)
       (effects
         (font

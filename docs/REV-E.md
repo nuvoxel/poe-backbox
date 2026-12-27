@@ -96,13 +96,36 @@ hold the cost. None of the Rev C faults needs them.
 - The case, light guide and shelf mount change with the outline and the deeper
   stack.
 
+## Checked against the datasheets
+
+Read from each maker's datasheet on 2026-12-27 and compared with the netlist
+and footprints.
+
+| Part | What was checked | Result |
+|---|---|---|
+| HR873168AE jack | Pins 1, 2 are the transmit pair (cable pins 1, 2); pins 4, 5 the receive pair (cable pins 3, 6); pin 3 is both centre taps; pin 6 is not fitted | Matches. Plus and minus are the right way round on both pairs |
+| HR873168AE jack | PoE: pins 7, 8 are the centre taps of the two data pairs, pins 9, 10 the spare pairs | Matches. Each pair of pins feeds its own rectifier |
+| HR873168AE jack | LEDs: green is 11 (anode), 12; yellow is 13 (anode), 14 | Matches |
+| HR873168AE jack | Hole positions and sizes in the recommended layout | JLC's footprint matches every dimension |
+| MB10F rectifier | Pins 1, 2 AC, 3 plus, 4 minus, numbered anticlockwise | Matches the symbol and JLC's footprint |
+| DP9900M-5V module | Pins 1, 2 output, 3 return, 5, 6 input plus, 7, 8 input minus. No rectifiers inside | Matches |
+| IP101GA | Pin numbers for the MDI pairs, INTR, REGOUT, ISET, reset and the LED pins | Matches |
+| IP101GA | INTR is open drain and needs a pull-up; tied low it puts the PHY in loopback | Confirms the Rev C fault and the fix |
+| IP101GA | LED wiring for an address bit of 1 (LED to 3.3 V) and of 0 (LED to ground), each with 5.1 k | Matches. R3 changed from 10 k to 5.1 k to follow it. Address is 1 |
+| 40-pin header, J7, Qwiic | Each pin's signal against Rev D, by position | Unchanged |
+
+The PoE module is an 802.3af part: 9 W at 70 °C and 6 W at 85 °C for the 5 V
+version.
+
+## 3D models
+
+The vendor models are not in this repository (see NOTICE). Put them in
+`jlclib.3dshapes/` beside the board file and the 3D view, renders and STEP
+export pick them up. The header uses JLC's model of the low-profile part.
+
 ## Still to measure or confirm
 
 - Socket height and standoff height on one panel, and a trial fit of the
   header at the spaced-out gap.
-- JLC's jack and bridge rectifier footprints against the makers' drawings. They
-  are JLC's own library parts and have not been checked independently.
-- Which jack pin is plus and which is minus on each Ethernet pair, and the
-  yellow jack LED's wiring, against the datasheets.
 - Part rotations in JLC's placement preview, for the jack, the header and the
   bridge rectifiers.
