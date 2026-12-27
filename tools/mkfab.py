@@ -62,6 +62,43 @@ ALIASES = {
 }
 JLC_COLS = ('Designator', 'Val', 'Package', 'Mid X', 'Mid Y', 'Rotation', 'Layer')
 
+# Rotation corrections for JLC, BOTTOM side only.
+#
+# Taken from the rev-C order (SMT026081763655, 2026-08): its Part Placement
+# page shows the placement as uploaded next to the one JLC's engineers
+# corrected. Comparing the two, part by part:
+#   - halo LEDs at 0 and 180 were turned 180; those at +90 and -90 were not
+#   - U1 (LQFP-48, uploaded at 90) was turned to 0
+#   - D1, U2, U3, D24 (all at 0), J6 (180), Y1 (90), M1 (-90) were left alone
+# One rule fits all of it: JLC wants a bottom-side angle of (offset - kicad),
+# with the offset depending on the footprint. An angle goes anticlockwise in
+# JLC's bottom view.
+#
+# Footprints not listed get 0. Keep "Confirm Parts Placement" on when
+# ordering; this only makes the preview start out closer.
+BOTTOM_OFFSET = (
+    (re.compile(r'^LED-SMD_4P-L4\.0-W1\.6-L$'), 180),   # SK6812SIDE halo LEDs
+    (re.compile(r'^CRYSTAL-SMD_4P-L3\.2-W2\.5'), 180),  # Y1
+    (re.compile(r'^Ag9900M$'), 180),                     # M1
+    (re.compile(r'^LQFP-48_'), 90),                      # U1
+    (re.compile(r'^SOT-23-6$'), 180),                    # rev-C D25; not on rev E
+)
+
+# Top side: only what JLC's preview of the rev-E upload showed (2026-12-27).
+# The 2x20 header came out a quarter turn off its pads; the bridge rectifiers
+# sat correctly.
+TOP_OFFSET = (
+    (re.compile(r'^HDR-SMD_2x20_P2\.54_PH-00695$'), 90),  # J1
+)
+
+def jlc_rotation(package, rot, layer):
+    k = float(rot) % 360
+    if layer != 'Bottom':
+        off = next((o for rx, o in TOP_OFFSET if rx.search(package)), 0)
+        return (k + off) % 360
+    off = next((o for rx, o in BOTTOM_OFFSET if rx.search(package)), 0)
+    return (off - k) % 360
+
 def cpl(src, dst, placed):
     rows = list(csv.reader(open(src, newline='')))
     head = [c.strip().lower() for c in rows[0]]
@@ -80,6 +117,7 @@ def cpl(src, dst, placed):
             v = rec[c].rstrip('m').rstrip('m')          # tolerate an existing suffix
             rec[c] = f"{float(v):.4f}mm"
         rec['Layer'] = rec['Layer'].capitalize()        # bottom -> Bottom
+        rec['Rotation'] = f"{jlc_rotation(rec['Package'], rec['Rotation'], rec['Layer']):.6f}"
         out.append([rec[c] for c in JLC_COLS])
     w = csv.writer(open(dst, 'w', newline=''))
     w.writerow(JLC_COLS); w.writerows(out)
