@@ -15,6 +15,14 @@ whole thing. Designed in KiCad 10.
 > cannot be used, and the RJ45 pins hit the panel's shield can. Rev E will fix
 > these. Read [docs/KNOWN-ISSUES.md](docs/KNOWN-ISSUES.md) first.
 
+## Buy one built
+
+If you would rather not have boards made, the NuVoxel shop sells this board
+assembled and tested, and the display it plugs onto:
+
+- [NuVoxel PoE Panel Board](https://shop.nuvoxel.com/products/nuvoxel-poe-panel-board)
+- [Waveshare ESP32-P4-WIFI6-Touch-LCD-4.3](https://shop.nuvoxel.com/products/waveshare-esp32-p4-wifi6-touch-lcd-4-3)
+
 ## What is on it
 
 | Block | Part |
