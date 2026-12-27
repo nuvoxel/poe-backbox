@@ -61,12 +61,12 @@ Added:
 | Part | Does | Bus | Address |
 |---|---|---|---|
 | INA219 (LCSC C138706) | Voltage and current on the PoE 5 V rail, so firmware knows PoE is present and what the board draws | I2C | 0x40 |
-| AHT20 (LCSC C2757850) | Temperature and humidity | I2C | 0x38 |
-| HP203B (LCSC C138665) | Barometric pressure | I2C | 0x76 |
 
-The sensors go on the panel side, away from the PoE module. Expect temperature
-to read warm inside a wall box; firmware will need an offset. No J7 pin is used
-for any of this.
+No J7 pin is used for this. The INA226 was the first choice but JLC had none in
+stock; the INA219 does the same job with slightly less precision.
+
+Considered and left out, to hold the cost: a temperature and humidity sensor
+(AHT20) and a pressure sensor (HP203B).
 
 ## Ordering
 
@@ -80,4 +80,3 @@ for any of this.
 - Socket height and standoff height on one panel, for the spacer.
 - The speaker's thickness. About 4.3 mm fits under the board at this gap.
 - The vertical jack's body height and pin positions, from its drawing.
-- The HP203B's address strap and its firmware driver.
