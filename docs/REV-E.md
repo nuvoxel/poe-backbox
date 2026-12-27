@@ -56,17 +56,9 @@ Must fix:
 5. **REGOUT decoupling.** 100 nF beside U1 pin 8.
 6. **I2C pull-ups** on the main SDA and SCL.
 
-Added:
-
-| Part | Does | Bus | Address |
-|---|---|---|---|
-| INA219 (LCSC C138706) | Voltage and current on the PoE 5 V rail, so firmware knows PoE is present and what the board draws | I2C | 0x40 |
-
-No J7 pin is used for this. The INA226 was the first choice but JLC had none in
-stock; the INA219 does the same job with slightly less precision.
-
-Considered and left out, to hold the cost: a temperature and humidity sensor
-(AHT20) and a pressure sensor (HP203B).
+Nothing else is added. A current monitor (INA219), a temperature and humidity
+sensor (AHT20) and a pressure sensor (HP203B) were considered and left out, to
+hold the cost. None of the Rev C faults needs them.
 
 ## Ordering
 
