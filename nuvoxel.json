@@ -2,9 +2,9 @@
   "$schema": "https://nuvoxel.com/schemas/build.v1.json",
   "schema": 1,
   "name": "PoE backbox board",
-  "summary": "A carrier board that adds PoE power, wired Ethernet and a 24-LED halo to the Waveshare ESP32-P4 4.3-inch touch panel. One network cable runs the whole thing. KiCad, 4 layers. The files are Rev D, never fabricated: read the known issues before ordering boards.",
+  "summary": "A carrier board that adds PoE power, wired Ethernet and a 24-LED halo to the Waveshare ESP32-P4 4.3-inch touch panel. One network cable runs the whole thing. KiCad, 4 layers. The files are the Rev E draft, not built yet: read its open items before ordering boards.",
   "license": "Apache-2.0",
-  "status": "Rev C built and tested, Rev E in design",
+  "status": "Rev C built and tested, Rev E draft",
   "tags": [
     "pcb",
     "kicad",
@@ -13,14 +13,14 @@
     "esp32",
     "open hardware"
   ],
-  "image": "docs/render-bottom.png",
+  "image": "docs/rev-e-angled.jpg",
   "docs": "docs/KNOWN-ISSUES.md",
   "parts": "docs/parts.csv",
   "models": [
     "backbox-poe.kicad_pro",
     "backbox-poe.kicad_sch",
     "backbox-poe.kicad_pcb",
-    "cad/backbox-poe-revD-edge.dxf"
+    "cad/backbox-poe-revE-edge.dxf"
   ],
   "links": [
     {
@@ -32,12 +32,12 @@
       "url": "https://shop.nuvoxel.com/products/waveshare-esp32-p4-wifi6-touch-lcd-4-3"
     },
     {
-      "label": "Known issues: read before ordering",
+      "label": "Rev C known issues",
       "url": "https://github.com/nuvoxel/poe-backbox/blob/main/docs/KNOWN-ISSUES.md"
     },
     {
-      "label": "Rev E draft design",
-      "url": "https://github.com/nuvoxel/poe-backbox/pull/3"
+      "label": "Rev E: changes and open items",
+      "url": "https://github.com/nuvoxel/poe-backbox/blob/main/docs/REV-E.md"
     },
     {
       "label": "Pinout",

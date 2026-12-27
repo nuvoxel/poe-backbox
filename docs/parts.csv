@@ -1,26 +1,25 @@
 name,quantity,url,note
+MB10F bridge rectifier,2,https://www.lcsc.com/product-detail/C108823.html,"BR1, BR2; LCSC C108823"
 "22 pF capacitor, 0603",2,https://www.lcsc.com/product-detail/C1653.html,"C1, C2; LCSC C1653"
-"100 nF capacitor, 0603",21,https://www.lcsc.com/product-detail/C14663.html,"C3, C4, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C51, C52, C69, C84, C85, C88, C89; LCSC C14663"
+"100 nF capacitor, 0603",22,https://www.lcsc.com/product-detail/C14663.html,"C3, C4, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C51, C52, C69, C84, C85, C88, C89, C90; LCSC C14663"
 "10 µF capacitor, 0603",5,https://www.lcsc.com/product-detail/C96446.html,"C5, C6, C8, C9, C70; LCSC C96446"
 "100 µF capacitor, 1206",5,https://www.lcsc.com/product-detail/C15008.html,"C7, C11, C81, C86, C87; LCSC C15008"
 "22 µF capacitor, 0805",1,https://www.lcsc.com/product-detail/C45783.html,C76; LCSC C45783
-SS34 Schottky diode,2,https://www.lcsc.com/product-detail/C8678.html,"D1, D2; LCSC C8678"
-SMF5.0A TVS diode,2,https://www.lcsc.com/product-detail/C19077497.html,"D3, D26; LCSC C19077497"
+SS34 Schottky diode,1,https://www.lcsc.com/product-detail/C8678.html,D1; LCSC C8678
 SK6812SIDE-A side-emitting RGB LED,24,https://www.lcsc.com/product-detail/C5378721.html,"D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D31, D32, D33, D34, D35, D36, D37, D38, D39, D40, D41, D42; LCSC C5378721"
 "Blue LED, 0603",1,https://www.lcsc.com/product-detail/C2986058.html,D24; LCSC C2986058
-SRV05-4 ESD protection,1,https://www.lcsc.com/product-detail/C85364.html,D25; LCSC C85364
 SMDJ64CA TVS diode,1,https://www.lcsc.com/product-detail/C2990261.html,D30; LCSC C2990261
-"2×20 pin header, 2.54 mm",1,https://www.lcsc.com/product-detail/C5156475.html,J1; LCSC C5156475
-HY931147C PoE network jack,1,https://www.lcsc.com/product-detail/C91754.html,J2; LCSC C91754
-TYPE-C-31-M-12 USB-C connector,1,https://www.lcsc.com/product-detail/C165948.html,J3; LCSC C165948
+"2×20 surface-mount pin header, 2.54 mm",1,https://www.lcsc.com/product-detail/C2685180.html,J1; LCSC C2685180
+HR873168AE PoE network jack,1,https://www.lcsc.com/product-detail/C19724783.html,J2; LCSC C19724783
 "Qwiic connector, JST SH 4-pin",1,https://www.lcsc.com/product-detail/C160404.html,J6; LCSC C160404
 "2×7 pin header, 2.54 mm",1,https://www.lcsc.com/product-detail/C492424.html,J7; LCSC C492424
 DP9900M-5V PoE power module,1,https://www.lcsc.com/product-detail/C5380106.html,M1; LCSC C5380106
 "6.2 kΩ resistor, 0603",1,https://www.lcsc.com/product-detail/C4260.html,R1; LCSC C4260
-"5.1 kΩ resistor, 0603",9,https://www.lcsc.com/product-detail/C23186.html,"R2, R6, R7, R13, R14, R20, R21, R39, R40; LCSC C23186"
-"10 kΩ resistor, 0603",1,https://www.lcsc.com/product-detail/C25804.html,R5; LCSC C25804
+"5.1 kΩ resistor, 0603",11,https://www.lcsc.com/product-detail/C23186.html,"R2, R3, R8, R9, R13, R14, R15, R20, R21, R39, R40; LCSC C23186"
+"10 kΩ resistor, 0603",2,https://www.lcsc.com/product-detail/C25804.html,"R4, R5; LCSC C25804"
 "330 Ω resistor, 0603",1,https://www.lcsc.com/product-detail/C23138.html,R16; LCSC C23138
-"1 kΩ resistor, 0603",4,https://www.lcsc.com/product-detail/C21190.html,"R17, R18, R19, R43; LCSC C21190"
+"470 Ω resistor, 0603",2,https://www.lcsc.com/product-detail/C23179.html,"R17, R18; LCSC C23179"
+"1 kΩ resistor, 0603",2,https://www.lcsc.com/product-detail/C21190.html,"R19, R43; LCSC C21190"
 IP101GA Ethernet PHY,1,https://www.lcsc.com/product-detail/C336124.html,U1; LCSC C336124
 AMS1117-3.3 regulator,1,https://www.lcsc.com/product-detail/C6186.html,U2; LCSC C6186
 74AHCT1G125 buffer,1,https://www.lcsc.com/product-detail/C7484.html,U3; LCSC C7484

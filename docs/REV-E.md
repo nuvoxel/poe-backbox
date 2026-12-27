@@ -148,3 +148,10 @@ jack on the wrong side of the board.
   header at the spaced-out gap.
 - Part rotations in JLC's placement preview, for the jack, the header and the
   bridge rectifiers.
+
+## Still to change
+
+- **100 nF beside U1 pins 14 and 36.** Both are on +3V3_PHY and the nearest
+  capacitor is C4, 21 mm and 14 mm away. Reported on Rev D in
+  [issue 4](https://github.com/nuvoxel/poe-backbox/issues/4) and measured in this
+  draft's board file.

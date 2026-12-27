@@ -19,8 +19,8 @@ pins are **mirrored from a Raspberry Pi header**: pin 1 is 5 V, pin 2 is 3V3.
 | 15 | GPIO21 | J7.10 | 16 | GPIO28 | RMII CRS_DV |
 | 17 | GPIO22 | J7.11 | 18 | 3V3 | not connected |
 | 19 | GND | GND | 20 | GPIO29 | RMII RXD0 |
-| 21 | GPIO24 | USB D− (J3) | 22 | GPIO30 | RMII RXD1 |
-| 23 | GPIO25 | USB D+ (J3) | 24 | GPIO31 | RMII MDC |
+| 21 | GPIO24 | not connected (Rev C, D: USB D−) | 22 | GPIO30 | RMII RXD1 |
+| 23 | GPIO25 | not connected (Rev C, D: USB D+) | 24 | GPIO31 | RMII MDC |
 | 25 | USBD_N | not connected | 26 | GND | GND |
 | 27 | USBD_P | not connected | 28 | GPIO34 | RMII TXD0 |
 | 29 | GND | GND | 30 | GPIO35 | RMII TXD1 |

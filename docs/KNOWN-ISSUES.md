@@ -1,7 +1,10 @@
 # Known issues and Rev E changes
 
-Found while bringing up Rev C in September 2026. Rev D changes only the board
-outline, so **all of these apply to the files in this repository**.
+Found while bringing up Rev C in September 2026. They apply to **Rev C**, the
+boards in use, and to Rev D, which changed only the outline. The files in this
+repository are now the Rev E draft, which is meant to fix them;
+[REV-E.md](REV-E.md) says what it actually does, and where it differs from the
+suggestions below.
 
 ## Must fix
 
@@ -78,3 +81,9 @@ which overheats M1.
   PHY joint that this would have caught.
 - Do not V-cut the panel. Parts sit about 1 mm from the north edge.
 - Minimum via drill is 0.30 mm.
+
+## Reported since
+
+- **PHY supply decoupling** ([issue 4](https://github.com/nuvoxel/poe-backbox/issues/4)).
+  U1's 3.3 V pins 14 and 36 have no capacitor nearby. This is also true of the
+  Rev E draft: the nearest is C4, 21 mm from pin 14 and 14 mm from pin 36.

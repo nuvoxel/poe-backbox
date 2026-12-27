@@ -1,5 +1,8 @@
 # Testing a new board
 
+Written for Rev C. On Rev E there is no TP8 or USB-C, the halo pull-down is on
+the board, and it sits on 1.5 mm spacers, not directly on the standoffs.
+
 Do these in order on each board. Read [KNOWN-ISSUES.md](KNOWN-ISSUES.md) first.
 
 **Safety**
