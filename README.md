@@ -48,6 +48,7 @@ side. Four M2.5 holes at 92.0 × 50.0 mm match the panel's standoffs.
 | `docs/PINOUT.md` | J1, J6 and J7, pin by pin |
 | `docs/KNOWN-ISSUES.md` | Faults found on Rev C, and what Rev E changes |
 | `docs/BRINGUP.md` | How to test a new board safely |
+| `docs/schematic.pdf` | The schematic as a PDF. Written by `gen-fab.sh`; not exported yet, so it is missing until the next run |
 | `gen-fab.sh` | Regenerates `fab/`, the renders and the CAD exports |
 
 `gen-fab.sh` uses `kicad-cli` from the macOS KiCad app; set `KICAD_CLI` to use
@@ -64,6 +65,11 @@ the same stack for workshop machines.
 
 The PoE side carries up to 57 V. Some of the RJ45's through-hole pins are at
 that voltage and face the panel. Keep them clear of its metal shield can.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). To report a safety problem, see
+[SECURITY.md](SECURITY.md).
 
 ## License
 

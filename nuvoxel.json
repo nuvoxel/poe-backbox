@@ -1,0 +1,18 @@
+{
+  "$schema": "https://nuvoxel.com/schemas/build.v1.json",
+  "schema": 1,
+  "name": "PoE backbox board",
+  "summary": "A carrier board that adds PoE power, wired Ethernet and a 24-LED halo to the Waveshare ESP32-P4 4.3-inch touch panel. One network cable runs the whole thing. KiCad, 4 layers.",
+  "license": "Apache-2.0",
+  "status": "Rev C built and tested, Rev E planned",
+  "tags": ["pcb", "kicad", "poe", "ethernet", "esp32", "open hardware"],
+  "image": "docs/render-bottom.png",
+  "docs": "docs/KNOWN-ISSUES.md",
+  "parts": "fab/backbox-poe-BOM.csv",
+  "models": ["cad/backbox-poe-revD-edge.dxf"],
+  "links": [
+    { "label": "Pinout", "url": "https://github.com/nuvoxel/poe-backbox/blob/main/docs/PINOUT.md" },
+    { "label": "In-wall keypad (firmware and enclosure)", "url": "https://github.com/nuvoxel/MMKeypad" },
+    { "label": "NuVoxel Panel", "url": "https://github.com/nuvoxel/panel" }
+  ]
+}

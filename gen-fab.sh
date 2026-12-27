@@ -31,6 +31,9 @@ rm -f "fab/$P-BOM-raw.csv" "fab/$P-CPL-raw.csv"
 "$K" pcb render --side top    --background opaque --quality high -w 1600 -h 1000 -o docs/render-top.png   "$P.kicad_pcb"
 "$K" pcb render --side bottom --background opaque --quality high -w 1600 -h 1000 -o docs/render-bottom.png "$P.kicad_pcb"
 
+# A schematic anyone can read without KiCad.
+"$K" sch export pdf -o docs/schematic.pdf "$P.kicad_sch"
+
 # Mechanical hand-off for case design. REV is baked into the filenames so a
 # stale outline can't be mistaken for the current one -- the board went
 # 60.7 -> 64.0mm tall in rev-C and back to 62.3mm in rev-D (south-edge trim
