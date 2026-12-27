@@ -9,6 +9,8 @@ warnings, and the board matches the schematic.** Not yet reviewed by a person,
 and no board has been made. The files in `fab/` are this draft. Do not order until the open items
 at the end of this page are closed.
 
+![Rev E, angled design render](rev-e-angled.jpg)
+
 ## Mechanical
 
 | Item | Rev C / D | Rev E |
