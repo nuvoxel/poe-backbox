@@ -1,0 +1,8 @@
+(version 1)
+(rule "intra_footprint_pad_clearance"
+	(condition "A.Reference == B.Reference")
+	(constraint clearance (min 0.04mm)))
+
+(rule "poe_creepage"
+	(condition "(A.NetName == '/VIN+' || A.NetName == '/VIN-') && B.NetClass != 'PoE' && B.NetClass != 'Ethernet'")
+	(constraint clearance (min 0.5mm)))

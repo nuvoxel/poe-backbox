@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "backbox-poe") (type "KiCad") (uri "${KIPRJMOD}/backbox-poe.kicad_sym") (options "") (descr ""))
+	(lib (name "jlclib") (type "KiCad") (uri "${KIPRJMOD}/jlclib.kicad_sym") (options "") (descr ""))
+)

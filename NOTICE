@@ -1,0 +1,18 @@
+NuVoxel PoE Backbox
+Copyright 2026 NuVoxel LLC
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material
+--------------------
+
+Some symbols and footprints in jlclib.kicad_sym, jlclib.pretty/ and
+backbox-poe.kicad_sym were converted from the LCSC/EasyEDA part library or
+taken from the KiCad libraries, and remain under their own terms.
+
+The vendor 3D models those footprints point to (jlclib.3dshapes/) are not
+included. KiCad opens, checks and plots the board without them; those parts
+are missing from the 3D view.
+
+Waveshare, Control4 and other names are trademarks of their owners. This
+project is not affiliated with or endorsed by them.
