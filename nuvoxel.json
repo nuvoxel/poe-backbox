@@ -2,19 +2,54 @@
   "$schema": "https://nuvoxel.com/schemas/build.v1.json",
   "schema": 1,
   "name": "PoE backbox board",
-  "summary": "A carrier board that adds PoE power, wired Ethernet and a 24-LED halo to the Waveshare ESP32-P4 4.3-inch touch panel. One network cable runs the whole thing. KiCad, 4 layers.",
+  "summary": "A carrier board that adds PoE power, wired Ethernet and a 24-LED halo to the Waveshare ESP32-P4 4.3-inch touch panel. One network cable runs the whole thing. KiCad, 4 layers. The files are Rev D, never fabricated: read the known issues before ordering boards.",
   "license": "Apache-2.0",
-  "status": "Rev C built and tested, Rev E planned",
-  "tags": ["pcb", "kicad", "poe", "ethernet", "esp32", "open hardware"],
+  "status": "Rev C built and tested, Rev E in design",
+  "tags": [
+    "pcb",
+    "kicad",
+    "poe",
+    "ethernet",
+    "esp32",
+    "open hardware"
+  ],
   "image": "docs/render-bottom.png",
   "docs": "docs/KNOWN-ISSUES.md",
-  "parts": "fab/backbox-poe-BOM.csv",
-  "models": ["cad/backbox-poe-revD-edge.dxf"],
+  "parts": "docs/parts.csv",
+  "models": [
+    "backbox-poe.kicad_pro",
+    "backbox-poe.kicad_sch",
+    "backbox-poe.kicad_pcb",
+    "cad/backbox-poe-revD-edge.dxf"
+  ],
   "links": [
-    { "label": "Buy the board, assembled", "url": "https://shop.nuvoxel.com/products/nuvoxel-poe-panel-board" },
-    { "label": "Buy the Waveshare display", "url": "https://shop.nuvoxel.com/products/waveshare-esp32-p4-wifi6-touch-lcd-4-3" },
-    { "label": "Pinout", "url": "https://github.com/nuvoxel/poe-backbox/blob/main/docs/PINOUT.md" },
-    { "label": "In-wall keypad (firmware and enclosure)", "url": "https://github.com/nuvoxel/MMKeypad" },
-    { "label": "NuVoxel Panel", "url": "https://github.com/nuvoxel/panel" }
+    {
+      "label": "Buy the board, assembled",
+      "url": "https://shop.nuvoxel.com/products/nuvoxel-poe-panel-board"
+    },
+    {
+      "label": "Buy the Waveshare display",
+      "url": "https://shop.nuvoxel.com/products/waveshare-esp32-p4-wifi6-touch-lcd-4-3"
+    },
+    {
+      "label": "Known issues: read before ordering",
+      "url": "https://github.com/nuvoxel/poe-backbox/blob/main/docs/KNOWN-ISSUES.md"
+    },
+    {
+      "label": "Rev E draft design",
+      "url": "https://github.com/nuvoxel/poe-backbox/pull/3"
+    },
+    {
+      "label": "Pinout",
+      "url": "https://github.com/nuvoxel/poe-backbox/blob/main/docs/PINOUT.md"
+    },
+    {
+      "label": "In-wall keypad: firmware and enclosure",
+      "url": "https://github.com/nuvoxel/MMKeypad"
+    },
+    {
+      "label": "NuVoxel Panel",
+      "url": "https://github.com/nuvoxel/panel"
+    }
   ]
 }
