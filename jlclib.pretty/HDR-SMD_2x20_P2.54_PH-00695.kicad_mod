@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -26.51 0)
 		(layer "F.SilkS")
-		(uuid "5b48929e-5d6d-42f3-a7ac-212b9f723a8e")
+		(uuid "1fa44f49-c534-4eae-94fa-ebe553e077e5")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "ws43 J3 40pin"
 		(at 0 26.51 0)
 		(layer "F.Fab")
-		(uuid "603e4e25-e474-46aa-9c83-eea972276d62")
+		(uuid "2b3b45d5-5781-4bba-a706-9b72c7887457")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "401fd5ab-84b1-4a0d-af2f-48b09d9fc101")
+		(uuid "30941704-9768-49d8-a8b2-27cb71e1f7d2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bdac58a0-8699-4ffb-a102-d1e1d0dcc275")
+		(uuid "b36ba57c-a1d4-4cfd-aa80-7afb05ec9eb1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1796,6 +1796,20 @@
 			)
 		)
 	)
+	(pad "" np_thru_hole circle
+		(at 0 -22.86 270)
+		(size 1.8 1.8)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "2c1ae1a0-9152-4229-9e77-6de050a6e9e8")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 22.86 270)
+		(size 1.8 1.8)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "84e140f1-cd7e-47c5-b026-4915ce5339e9")
+	)
 	(pad "1" smd rect
 		(at -2.325 -24.13)
 		(size 2.749999 1)
@@ -2037,7 +2051,7 @@
 		(uuid "c030963e-88fe-4bd0-aedd-dab5add75241")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/jlclib.3dshapes/HDR-SMD_40P-P2.54-M-LS-2X20P.wrl"
+	(model "${KIPRJMOD}/jlclib.3dshapes/HDR-SMD_40P-P2.54-M-LS-2X20P.step"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -2045,7 +2059,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-				(xyz 0 0 90)
+			(xyz 0 0 90)
 		)
 	)
 )

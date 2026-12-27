@@ -37,6 +37,11 @@ of each 3 mm pin in the socket. Whether that is enough contact has to be tried
 on a real panel. A header with a 2 mm base and the same 3 mm pin would seat
 fully at this gap, if one is in stock.
 
+The header has two locating pegs, 1.8 mm across and about 1.85 mm long, between
+the rows one pin in from each end. The board has a 1.8 mm unplated hole for each.
+JLC's own footprint and 3D model for the part both show them; the first Rev E
+draft used a generic header footprint and had no holes.
+
 The header's outer row of leads ends level with the board edge, because the
 panel's socket is 4 mm from its own edge. The outer pads stop 0.3 mm short of
 the edge, so those leads get a heel fillet and no toe fillet.
@@ -129,6 +134,11 @@ version.
 The vendor models are not in this repository (see NOTICE). Put them in
 `jlclib.3dshapes/` beside the board file and the 3D view, renders and STEP
 export pick them up. The header uses JLC's model of the low-profile part.
+
+The jack, the halo LEDs and the header point at the vendor STEP files, with
+the offsets written into the footprints. EasyEDA's STEP files are not in the
+same position as its VRML files, so substituting one for the other puts the
+jack on the wrong side of the board.
 
 ## Still to measure or confirm
 
