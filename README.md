@@ -70,7 +70,8 @@ that voltage and face the panel. Keep them clear of its metal shield can.
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). To report a safety problem, see
-[SECURITY.md](SECURITY.md).
+[SECURITY.md](SECURITY.md). Everyone taking part follows the
+[code of conduct](CODE_OF_CONDUCT.md).
 
 ## License
 

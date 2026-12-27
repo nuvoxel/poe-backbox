@@ -3,6 +3,9 @@
 This board is shared by the in-wall keypad, the NuVoxel Panel and the NuVoxel
 Shelf, so a change here lands in three products. Thanks for helping get it right.
 
+Everyone taking part is expected to follow the
+[code of conduct](CODE_OF_CONDUCT.md).
+
 ## Where things go
 
 - **Something is wrong with the board** — open an
