@@ -6,11 +6,11 @@
   (paper "A3")
   (title_block
     (title "NuVoxel PoE Backbox")
-    (date "2026-08-25")
-    (rev "D")
+    (date "2026-12-26")
+    (rev "E")
     (company "NuVoxel")
     (comment 1 "Apache-2.0. github.com/nuvoxel/poe-backbox")
-    (comment 2 "Rev D was never fabricated. Read docs/KNOWN-ISSUES.md before ordering.")
+    (comment 2 "Rev E draft: not yet routed or checked. See docs/REV-E.md.")
   )
 
   (lib_symbols
@@ -5865,7 +5865,7 @@
             (effects
               (font
                 (size 1.27 1.27)))))
-        (pin no_connect line
+        (pin input line
           (at 12.7 24.13 270)
           (length 2.54)
           (name "INTR"
@@ -10659,13 +10659,9 @@
     (at 54.61 99.06)
     (uuid "6818e1d7-0c9f-4a43-8381-0e24b8d52ba0"))
 
-  (no_connect
-    (at 38.1 45.72)
-    (uuid "365612c4-cab8-4abb-86d0-32ffc5e97dd8"))
+  
 
-  (no_connect
-    (at 38.1 60.96)
-    (uuid "17e14c2a-2b75-4609-aded-735e52c9f097"))
+  
 
 
   (wire
@@ -10891,14 +10887,7 @@
 
   
 
-  (wire
-    (pts
-      (xy 105.41 62.23)
-      (xy 95.25 62.23))
-    (stroke
-      (width 0)
-      (type default))
-    (uuid "85736f7c-fe6f-4d94-b023-4a842a81e2d1"))
+  
 
   (wire
     (pts
@@ -11096,25 +11085,17 @@
       (type default))
     (uuid "cab5a1d0-05d2-41c4-b01d-89e31304f765"))
 
-  (wire
-    (pts
-      (xy 105.41 59.69)
-      (xy 95.25 59.69))
-    (stroke
-      (width 0)
-      (type default))
-    (uuid "d29e707c-8815-46b2-a1b8-1901151d4359"))
+  
 
 
 
-  (wire
-    (pts
-      (xy 118.11 119.38)
-      (xy 105.41 120.65))
-    (stroke
-      (width 0)
-      (type default))
-    (uuid "d7fdae59-ad9c-4d8f-86ba-a74a7a4188ed"))
+  (label "+3V3_PHY"
+    (at 118.11 119.38 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "3b0a542a-6cef-4349-85ac-4118d46875d5"))
 
   (wire
     (pts
@@ -11378,89 +11359,33 @@
       (xy 40.64 215.9))
     (uuid "dd066527-759c-4484-92f2-7fee07bab6f1"))
 
-  (wire
-    (pts
-      (xy 38.1 40.64)
-      (xy 35.56 40.64))
-    (uuid "7177d1c9-c128-46bc-bd77-76771d756773"))
+  
 
-  (wire
-    (pts
-      (xy 38.1 43.18)
-      (xy 35.56 43.18))
-    (uuid "3d755db6-3a0b-4b1d-8da0-0c4d5bf009c3"))
+  
 
-  (wire
-    (pts
-      (xy 38.1 48.26)
-      (xy 35.56 48.26))
-    (uuid "020be3aa-2414-45d3-8468-04891bc9f12a"))
+  
 
-  (wire
-    (pts
-      (xy 38.1 50.8)
-      (xy 35.56 50.8))
-    (uuid "a86f1fd3-7151-4de1-8749-9454bae571c0"))
+  
 
-  (wire
-    (pts
-      (xy 38.1 53.34)
-      (xy 35.56 53.34))
-    (uuid "e4638d18-2c90-4ab2-8c91-0cbd5ccf8dea"))
+  
 
-  (wire
-    (pts
-      (xy 38.1 55.88)
-      (xy 35.56 55.88))
-    (uuid "ca7b6214-9134-4f2d-9c1c-daf80020841e"))
+  
 
-  (wire
-    (pts
-      (xy 38.1 58.42)
-      (xy 35.56 58.42))
-    (uuid "3e2d8361-22bb-4974-b25d-e877eff30845"))
+  
 
-  (wire
-    (pts
-      (xy 38.1 63.5)
-      (xy 35.56 63.5))
-    (uuid "ac718efb-0f08-40f4-ad52-6252f45f8cd8"))
+  
 
-  (wire
-    (pts
-      (xy 38.1 66.04)
-      (xy 35.56 66.04))
-    (uuid "8d2d07c9-325a-49b4-b261-062ff19ba55a"))
+  
 
-  (wire
-    (pts
-      (xy 38.1 68.58)
-      (xy 35.56 68.58))
-    (uuid "57dec39e-6481-488b-93a8-dddbdd6adbea"))
+  
 
-  (wire
-    (pts
-      (xy 55.88 60.96)
-      (xy 58.42 60.96))
-    (uuid "64c1f8c8-c2a2-4658-a8a9-a1b357c14059"))
+  
 
-  (wire
-    (pts
-      (xy 55.88 63.5)
-      (xy 58.42 63.5))
-    (uuid "8ad034f3-628d-486a-943b-01c30c1304c4"))
+  
 
-  (wire
-    (pts
-      (xy 55.88 66.04)
-      (xy 58.42 66.04))
-    (uuid "94995f91-c36c-4b0b-9f26-2340fa28093c"))
+  
 
-  (wire
-    (pts
-      (xy 55.88 68.58)
-      (xy 58.42 68.58))
-    (uuid "9b98a8b7-5f8c-4dbb-9659-c978c66bb0dd"))
+  
 
   (text "ws43 HEADER  (J1)"
     (at 14 65 0)
@@ -11566,13 +11491,7 @@
       (justify left bottom))
     (uuid "032da97e-8956-413b-a973-c6cc3dcf389b"))
 
-  (label "+5V_USB"
-    (at 140.97 165.1 180)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify right bottom))
-    (uuid "0389cc28-237c-485e-b6a4-55ce06f994c7"))
+  
 
   (label "MDI_TP"
     (at 130.81 96.52 180)
@@ -11708,13 +11627,7 @@
       (justify left bottom))
     (uuid "149a160f-948f-419f-ad4e-adc1a6a93f8f"))
 
-  (label "+5V_USB"
-    (at 279.4 139.7 90)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left bottom))
-    (uuid "15d71711-9c66-4a24-88b7-c269031839b5"))
+  
 
   (label "+5V"
     (at 279.4 129.54 90)
@@ -12068,13 +11981,7 @@
       (justify left bottom))
     (uuid "4a7314b2-4538-471b-8c6c-a2fd9292149a"))
 
-  (label "+5V_USB"
-    (at 290.83 73.66 0)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left bottom))
-    (uuid "4b5c87b9-0042-4e74-8677-3ea53651a25e"))
+  
 
   (label "HALO_D0"
     (at 44.45 199.39 90)
@@ -12117,21 +12024,9 @@
       (justify left bottom))
     (uuid "54d4cbe1-4648-4050-ab10-d185385bd987"))
 
-  (label "USB_DM"
-    (at 20.32 109.22 0)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left bottom))
-    (uuid "55cfa0fd-f6b1-49e4-ac09-72b66d4bc48b"))
+  
 
-  (label "GND"
-    (at 100.33 67.31 90)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left bottom))
-    (uuid "5644a824-31f5-4e27-9441-0c0b18d2bc67"))
+  
 
   (label "GND"
     (at 219.71 207.01 90)
@@ -12173,13 +12068,7 @@
       (justify left bottom))
     (uuid "595aba75-bfd9-4b7e-80b6-01948c36f58e"))
 
-  (label "+5V"
-    (at 133.35 165.1 0)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left bottom))
-    (uuid "59ff1384-27c3-4586-83b4-0e0a24063fa9"))
+  
 
   (label "GND"
     (at 105.41 261.62 90)
@@ -12289,21 +12178,9 @@
       (justify right bottom))
     (uuid "6c4970dc-ebf8-49b2-9863-2bdf649a7eea"))
 
-  (label "USB_DP"
-    (at 95.25 59.69 0)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left bottom))
-    (uuid "6cbdc7e3-72ea-4e88-987f-cdbb8446f5c6"))
+  
 
-  (label "+5V_USB"
-    (at 91.44 52.07 0)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left bottom))
-    (uuid "6d553282-f7c8-4de7-8440-a9cc9ee74cac"))
+  
 
   (label "QW_SCL"
     (at 20.32 129.54 0)
@@ -12442,13 +12319,7 @@
     (uuid "7e44644c-5078-4240-8175-ed5a5592bb77"))
 
 
-  (label "CC1"
-    (at 69.85 38.1 270)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify right bottom))
-    (uuid "7e80c502-44dd-4dde-97e0-184ea7db8d72"))
+  
 
   (label "VIN-"
     (at 170.18 156.21 0)
@@ -12604,13 +12475,7 @@
       (justify right bottom))
     (uuid "92b6e30f-c293-4556-b9c8-816bc325f668"))
 
-  (label "+5V_USB"
-    (at 100.33 54.61 270)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify right bottom))
-    (uuid "9381dcde-f4ac-4864-8c5a-419f9294ad70"))
+  
 
   (label "HALO_LS"
     (at 44.45 191.77 270)
@@ -12670,13 +12535,7 @@
       (justify right bottom))
     (uuid "979b547a-51a9-4e9f-a427-6b9ef75d85de"))
 
-  (label "GND"
-    (at 69.85 45.72 90)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left bottom))
-    (uuid "9b2ab1f4-3ebc-4efc-a1dc-7ad68be98665"))
+  
 
   (label "+5V_POE"
     (at 190.5 143.51 180)
@@ -12947,13 +12806,7 @@
       (justify left bottom))
     (uuid "bccfc683-53d1-4ad1-b302-4ea4afe36708"))
 
-  (label "GND"
-    (at 82.55 45.72 90)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left bottom))
-    (uuid "bdd9321a-c601-4b81-96fc-0634bc8be550"))
+  
 
   (label "+5V"
     (at -6.35 83.82 0)
@@ -13106,13 +12959,7 @@
       (justify right bottom))
     (uuid "d189de89-888d-43c7-a89f-7a397d4d7645"))
 
-  (label "GND"
-    (at 121.92 59.69 180)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify right bottom))
-    (uuid "d4160d3f-4d95-4f61-8c4c-60557c31d897"))
+  
 
   (label "+3V3_PHY"
     (at 246.38 76.2 270)
@@ -13204,13 +13051,7 @@
       (justify right bottom))
     (uuid "df08c9ed-4c4a-4442-b4e6-2842a3700689"))
 
-  (label "USB_DM"
-    (at 95.25 62.23 0)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left bottom))
-    (uuid "e0b56817-76ea-4349-aaef-c6b4b8db3ae5"))
+  
 
   
 
@@ -13264,13 +13105,7 @@
       (justify left bottom))
     (uuid "e9bf4553-23f2-4445-939e-22351ee24f51"))
 
-  (label "CC2"
-    (at 82.55 38.1 270)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify right bottom))
-    (uuid "e9e836d0-707a-44db-bb96-61c106e90efb"))
+  
 
   (label "RMII_MDC"
     (at 331.47 73.66 0)
@@ -13340,7 +13175,7 @@
       (justify right bottom))
     (uuid "f88429fc-0021-49ea-9a44-e1959a19cc05"))
 
-  (label "+3V3_PHY"
+  (label "GND"
     (at 105.41 120.65 270)
     (effects
       (font
@@ -13356,13 +13191,7 @@
       (justify right bottom))
     (uuid "f9d5dc4a-f2a7-4c14-b7fc-39935d2641f5"))
 
-  (label "+5V_USB"
-    (at 114.3 59.69 0)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left bottom))
-    (uuid "fa24eda8-cd03-4966-8e12-2847781b0b0e"))
+  
 
   (label "GND"
     (at 160.02 207.01 90)
@@ -13372,13 +13201,7 @@
       (justify left bottom))
     (uuid "fa6fb4b8-99f3-4a22-9f42-c6915df4909e"))
 
-  (label "USB_DP"
-    (at 20.32 111.76 0)
-    (effects
-      (font
-        (size 1.27 1.27))
-      (justify left bottom))
-    (uuid "fb43a6ba-e391-43ac-95b2-e2e7671f584a"))
+  
 
   (label "RMII_RXD1"
     (at 130.81 129.54 180)
@@ -13512,11 +13335,11 @@
     (at 187.96 110.49 180)
     (uuid "cc8daacd-3bc1-4e85-b31d-cc99add335de"))
 
-  (label "ACT_R"
+  (label "PHY_AD3"
     (at 220.98 102.87 0)
     (uuid "be12f318-825d-4bb5-a1f4-4237f445b72a"))
 
-  (label "PHY_AD3"
+  (label "ACT_R"
     (at 220.98 105.41 0)
     (uuid "8886bc2c-131f-442e-8c4c-5536ffe87007"))
 
@@ -13576,123 +13399,35 @@
     (at 40.64 215.9 270)
     (uuid "dbd2eb9f-b831-46cf-b03a-99036e079d77"))
 
-  (label "GND"
-    (at 35.56 40.64 180)
-    (uuid "01c5a0c8-bdfb-4902-b64d-b42e70f53838"))
+  
 
-  (label "+5V_USB"
-    (at 35.56 43.18 180)
-    (uuid "84eb1028-747b-43b5-8eaf-df159ed950fb"))
+  
 
-  (label "CC1"
-    (at 35.56 48.26 180)
-    (uuid "5cb66dd2-a50b-4349-92ba-6d6f6fe1e27d"))
+  
 
-  (label "USB_DM"
-    (at 35.56 50.8 180)
-    (uuid "5b1115c8-0cc0-47b2-b0d5-5da528100194"))
+  
 
-  (label "USB_DP"
-    (at 35.56 53.34 180)
-    (uuid "1490e64a-456d-4caf-bd8b-35927c3e1acf"))
+  
 
-  (label "USB_DM"
-    (at 35.56 55.88 180)
-    (uuid "846d8ed7-3926-487d-93ae-257aaca8ce4a"))
+  
 
-  (label "USB_DP"
-    (at 35.56 58.42 180)
-    (uuid "dde8b533-16ba-41f2-b8bb-d3b898db794f"))
+  
 
-  (label "CC2"
-    (at 35.56 63.5 180)
-    (uuid "6c6df096-067c-4718-9d48-932acb317408"))
+  
 
-  (label "+5V_USB"
-    (at 35.56 66.04 180)
-    (uuid "d52b05ea-9623-4fe0-b644-fb6f75c627dd"))
+  
 
-  (label "GND"
-    (at 35.56 68.58 180)
-    (uuid "f9cae152-5918-4116-b22a-b9d0590dfaec"))
+  
 
-  (label "GND"
-    (at 58.42 60.96 0)
-    (uuid "b9c448ba-34c9-4d29-b534-b908105f6c1d"))
+  
 
-  (label "GND"
-    (at 58.42 63.5 0)
-    (uuid "5a7d44fb-fdac-4b73-8f68-4b0ef14184e8"))
+  
 
-  (label "GND"
-    (at 58.42 66.04 0)
-    (uuid "cb183fbd-db9a-4f90-bae7-499bab993b43"))
+  
 
-  (label "GND"
-    (at 58.42 68.58 0)
-    (uuid "db632bc1-6011-49ce-8ac9-6375d232b887"))
+  
 
-  (symbol
-    (lib_id "Device:R")
-    (at 69.85 41.91 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid "01fffa58-b1e7-4296-ad41-d732b4290491")
-    (property "Reference" "R6"
-      (at 69.85 39.37 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "5.1k CC1"
-      (at 69.85 44.45 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-      (at 68.072 41.91 90)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Datasheet" ""
-      (at 69.85 41.91 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Description" "Resistor"
-      (at 69.85 41.91 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "LCSC Part" "C23186"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid "096171b4-2292-42ce-8034-bf55d4f49065"))
-    (pin "2"
-      (uuid "6eb1270a-e0d1-4e81-beac-2011dd8cf1be"))
-    (instances
-      (project "backbox-poe"
-        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
-          (reference "R6")
-          (unit 1)))))
+  
 
   (symbol
     (lib_id "Device:C")
@@ -14111,59 +13846,7 @@
 
   
 
-  (symbol
-    (lib_id "power:PWR_FLAG")
-    (at 279.4 139.7 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid "232718b8-18d7-4225-a211-046d4d7c4163")
-    (property "Reference" "#FLG3"
-      (at 279.4 137.16 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "PWR_FLAG"
-      (at 279.4 142.24 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Footprint" ""
-      (at 279.4 139.7 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Datasheet" ""
-      (at 279.4 139.7 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Description" "Special symbol for telling ERC where power comes from"
-      (at 279.4 139.7 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (pin "1"
-      (uuid "5c6340da-2f9f-4beb-9ae1-ad53a87b54c1"))
-    (instances
-      (project "backbox-poe"
-        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
-          (reference "#FLG3")
-          (unit 1)))))
+  
 
   (symbol
     (lib_id "Device:R")
@@ -15015,67 +14698,7 @@
           (reference "C12")
           (unit 1)))))
 
-  (symbol
-    (lib_id "Device:R")
-    (at 82.55 41.91 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid "4b1cfdbe-1216-4e85-86a7-614c03a0ca51")
-    (property "Reference" "R7"
-      (at 82.55 39.37 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "5.1k CC2"
-      (at 82.55 44.45 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-      (at 80.772 41.91 90)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Datasheet" ""
-      (at 82.55 41.91 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Description" "Resistor"
-      (at 82.55 41.91 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "LCSC Part" "C23186"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid "0092f18b-eb02-4108-976f-03e2f805f63e"))
-    (pin "2"
-      (uuid "13c9578e-8348-4b6d-990f-976b2bc0a2c8"))
-    (instances
-      (project "backbox-poe"
-        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
-          (reference "R7")
-          (unit 1)))))
+  
 
   (symbol
     (lib_id "backbox-poe:DP9900-5V")
@@ -16763,58 +16386,7 @@
           (reference "J6")
           (unit 1)))))
 
-  (symbol
-    (lib_id "Connector:TestPoint")
-    (at 290.83 73.66 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid "97c38413-e406-40b2-9ab6-46a74098a126")
-    (property "Reference" "TP8"
-      (at 105.41 144.78 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "+5V_USB"
-      (at 105.41 152.4 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-      (at 105.41 148.59 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Datasheet" ""
-      (at 105.41 148.59 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Description" ""
-      (at 105.41 148.59 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (pin "1"
-      (uuid "dcb5ece7-bda0-45a1-8953-07799b66dcc1"))
-    (instances
-      (project "backbox-poe"
-        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
-          (reference "TP8")
-          (unit 1)))))
+  
 
   
 
@@ -17364,67 +16936,7 @@
           (reference "U1")
           (unit 1)))))
 
-  (symbol
-    (lib_id "Device:D_TVS")
-    (at 118.11 59.69 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid "b1bf49fd-19d6-4195-8ed3-8aa7031d6655")
-    (property "Reference" "D26"
-      (at 118.11 62.23 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "SMF5.0A"
-      (at 118.11 57.15 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Footprint" "jlclib:SOD-123FL_L2.7-W1.8-LS3.8-RD"
-      (at 118.11 59.69 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Datasheet" ""
-      (at 118.11 59.69 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Description" "Bidirectional transient-voltage-suppression diode"
-      (at 118.11 59.69 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "LCSC Part" "C19077497"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid "14837fc5-5d3c-4b72-bd56-7f6bea25c81c"))
-    (pin "2"
-      (uuid "e6b2fbad-e8ad-40e1-869f-cc9d7d73cce8"))
-    (instances
-      (project "backbox-poe"
-        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
-          (reference "D26")
-          (unit 1)))))
+  
 
   (symbol
     (lib_id "Device:R")
@@ -17635,7 +17147,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Footprint" "jlclib:PinHeader_2x20_backmount"
+    (property "Footprint" "jlclib:HDR-SMD_2x20_P2.54_PH-00695"
       (at 25.4 106.68 0)
       (hide yes)
       (show_name no)
@@ -17659,7 +17171,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "LCSC Part" "C5156475"
+    (property "LCSC Part" "C2685180"
       (at 0 0 0)
       (effects
         (font
@@ -18003,7 +17515,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Value" "1k"
+    (property "Value" "470"
       (at 90.17 127 0)
       (show_name no)
       (do_not_autoplace no)
@@ -18034,7 +17546,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "LCSC Part" "C21190"
+    (property "LCSC Part" "C23179"
       (at 0 0 0)
       (effects
         (font
@@ -18440,7 +17952,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Value" "1k"
+    (property "Value" "470"
       (at 105.41 127 0)
       (show_name no)
       (do_not_autoplace no)
@@ -18471,7 +17983,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "LCSC Part" "C21190"
+    (property "LCSC Part" "C23179"
       (at 0 0 0)
       (effects
         (font
@@ -18487,67 +17999,7 @@
           (reference "R18")
           (unit 1)))))
 
-  (symbol
-    (lib_id "Device:D_TVS")
-    (at 95.25 52.07 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid "e2f94c8b-c56d-477e-beca-91bef4e1ca4c")
-    (property "Reference" "D3"
-      (at 95.25 49.53 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "SMF5.0A C19077497"
-      (at 95.25 54.61 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Footprint" "jlclib:SOD-123FL_L2.7-W1.8-LS3.8-RD"
-      (at 95.25 52.07 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Datasheet" ""
-      (at 95.25 52.07 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Description" "Bidirectional transient-voltage-suppression diode"
-      (at 95.25 52.07 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "LCSC Part" "C19077497"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid "2d564694-1915-4cac-9be1-71903b8fd612"))
-    (pin "2"
-      (uuid "3607b8b5-6c90-4dd7-a8db-8373ac8f41a6"))
-    (instances
-      (project "backbox-poe"
-        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
-          (reference "D3")
-          (unit 1)))))
+  
 
   (symbol
     (lib_id "Device:C")
@@ -18731,80 +18183,7 @@
           (reference "#FLG_3V3PHY01")
           (unit 1)))))
 
-  (symbol
-    (lib_id "Power_Protection:USBLC6-2SC6")
-    (at 100.33 59.69 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid "f837bbb7-0c7d-4c3b-a5b4-52a9a23e0b22")
-    (property "Reference" "D25"
-      (at 100.965 65.405 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left)))
-    (property "Value" "SRV05-4"
-      (at 100.965 63.5 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left)))
-    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-      (at 101.6 53.34 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27)
-          (italic yes))
-        (justify left)))
-    (property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-      (at 101.6 51.435 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (justify left)))
-    (property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-      (at 100.33 59.69 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "LCSC Part" "C85364"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid "eac8b511-d99a-4414-822c-8f374d92540f"))
-    (pin "2"
-      (uuid "bc82c351-5466-44a5-9f3e-34eda68de79b"))
-    (pin "3"
-      (uuid "9480c6b1-cf34-4583-acbe-0c898fa3b927"))
-    (pin "4"
-      (uuid "e56e2aad-5f00-4107-8053-dc3eb7984075"))
-    (pin "5"
-      (uuid "4a677eea-2f07-4ae0-995c-1fa15397ca0b"))
-    (pin "6"
-      (uuid "85533863-7183-4e45-b792-084c60b36daf"))
-    (instances
-      (project "backbox-poe"
-        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
-          (reference "D25")
-          (unit 1)))))
+  
 
   (symbol
     (lib_id "Device:C")
@@ -18870,67 +18249,7 @@
           (reference "C4")
           (unit 1)))))
 
-  (symbol
-    (lib_id "Device:D_Schottky")
-    (at 137.16 165.1 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid "fd067086-083d-483d-b22e-98172e7b3e19")
-    (property "Reference" "D2"
-      (at 137.16 162.56 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "SS34 USB-OR"
-      (at 137.16 167.64 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Footprint" "jlclib:SMA_L4.3-W2.6-LS5.2-RD"
-      (at 137.16 165.1 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Datasheet" ""
-      (at 137.16 165.1 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Description" "Schottky diode"
-      (at 137.16 165.1 0)
-      (hide yes)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "LCSC Part" "C8678"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "1"
-      (uuid "ecda22fe-9297-4036-be36-25ffec0009b0"))
-    (pin "2"
-      (uuid "daf5a1c3-0c7a-4ed5-b8ce-fdb6e6883285"))
-    (instances
-      (project "backbox-poe"
-        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
-          (reference "D2")
-          (unit 1)))))
+  
 
   (symbol
     (lib_id "backbox-poe:74AHCT1G125")
@@ -19356,79 +18675,7 @@
           (reference "C86")
           (unit 1)))))
 
-  (symbol
-    (lib_id "jlclib:TYPE-C-31-M-12")
-    (at 44.45 54.61 0)
-    (unit 1)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (uuid "9314701e-f99f-4643-9c72-8dbe8dba7905")
-    (property "Reference" "J3"
-      (at 44.45 36.83 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Value" "TYPE-C-31-M-12"
-      (at 44.45 39.37 0)
-      (effects
-        (font
-          (size 1.27 1.27))))
-    (property "Footprint" "jlclib:USB-C-HRO_TYPE-C-31-M-12"
-      (at 44.45 54.61 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "Datasheet" ""
-      (at 44.45 54.61 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (property "LCSC Part" "C165948"
-      (at 0 0 0)
-      (effects
-        (font
-          (size 1.27 1.27))
-        (hide yes)))
-    (pin "A1B12"
-      (uuid "2c7d70cb-dfe3-4e6f-a3b6-726b2473e6ec"))
-    (pin "A4B9"
-      (uuid "0c7de56e-a3bb-468f-8503-2e8dca7dcc5d"))
-    (pin "B8"
-      (uuid "d577e277-d253-4475-8ba3-400b926bc925"))
-    (pin "A5"
-      (uuid "2d25ba1d-c899-40be-9117-bcfeb5b009c9"))
-    (pin "B7"
-      (uuid "68919ef6-1487-41fd-b191-0b05f60760c5"))
-    (pin "A6"
-      (uuid "f86504d2-0e77-4e77-a667-42b075c9217a"))
-    (pin "A7"
-      (uuid "9ce4bcbe-fa04-4a98-a1f3-3c4f9fb179c8"))
-    (pin "B6"
-      (uuid "ca4a757d-6ecc-4bc0-8cdb-509aef704ec0"))
-    (pin "A8"
-      (uuid "b59c4244-918e-4698-ad19-79361109ee22"))
-    (pin "B5"
-      (uuid "5a546d59-08ea-4f4c-9d4e-53ae0a99a348"))
-    (pin "B4A9"
-      (uuid "c6b25b06-3c70-4a96-9db8-7c48c223abb4"))
-    (pin "B1A12"
-      (uuid "269a93e5-ae21-413b-af2c-a42bbe72ad42"))
-    (pin "1"
-      (uuid "28c6c91b-069c-41af-b8b7-46ef11ed9363"))
-    (pin "2"
-      (uuid "6cc15d31-5e9b-47db-ba3b-0d26de3bdf6d"))
-    (pin "3"
-      (uuid "fbc89458-9205-464f-9908-50587395b021"))
-    (pin "4"
-      (uuid "759f1b28-97d0-48ee-a170-24c7e0357f7c"))
-    (instances
-      (project "backbox-poe"
-        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
-          (reference "J3")
-          (unit 1)))))
+  
 
   (rectangle
     (start 165 100)
@@ -19539,7 +18786,379 @@
         (size 1.27 1.27))
       (justify left bottom))
     (uuid "034c621c-5de2-454d-939d-5b2529117f19"))
-(sheet_instances
+(no_connect
+    (at 20.32 111.76)
+    (uuid "952d4d5f-d153-4ec4-821a-940013d2611f"))
+  (no_connect
+    (at 20.32 109.22)
+    (uuid "36cd9587-4d8a-436b-b283-e5c75f6ed0e0"))
+  (symbol
+    (lib_id "Device:R")
+    (at 312.42 185.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d01a55f3-4ff1-42af-8966-3ab1c135231b")
+    (property "Reference" "R15"
+      (at 312.42 181.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "5.1k"
+      (at 312.42 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 312.42 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 312.42 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC Part" "C23186"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (instances
+      (project "backbox-poe"
+        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
+          (reference "R15")
+          (unit 1)))))
+  (label "+3V3_PHY"
+    (at 312.42 181.61 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "fe744333-0f7e-4182-9b99-c72aa50236e4"))
+  (label "PHY_INTR"
+    (at 312.42 189.23 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "0b2e0982-c5bc-4a42-83a1-0bb20eef9ff3"))
+  (symbol
+    (lib_id "Device:R")
+    (at 327.66 185.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "fd433f76-fc59-4110-b6a0-73ccd1fc7af1")
+    (property "Reference" "R4"
+      (at 327.66 181.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "10k"
+      (at 327.66 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 327.66 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 327.66 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC Part" "C25804"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (instances
+      (project "backbox-poe"
+        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
+          (reference "R4")
+          (unit 1)))))
+  (label "HALO_DIN_3V3"
+    (at 327.66 181.61 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "5f8aca46-ee2f-432b-a78a-dd8c4b2733a0"))
+  (label "GND"
+    (at 327.66 189.23 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "f178f1ed-e332-4b8c-bcfa-4c27afc4050a"))
+  (symbol
+    (lib_id "Device:R")
+    (at 342.9 185.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "02bb9fcf-5dee-4922-914b-ec824f5e8ad8")
+    (property "Reference" "R3"
+      (at 342.9 181.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "10k"
+      (at 342.9 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 342.9 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 342.9 185.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC Part" "C25804"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (instances
+      (project "backbox-poe"
+        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
+          (reference "R3")
+          (unit 1)))))
+  (label "PHY_AD3"
+    (at 342.9 181.61 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "b65c3a06-f8e2-4ee8-acef-76b85a763c96"))
+  (label "GND"
+    (at 342.9 189.23 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "a1f57447-c542-4ee5-a60c-1a57e245cb73"))
+  (symbol
+    (lib_id "Device:C")
+    (at 358.14 185.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "aadc5d79-9f36-47c1-b365-d2bef0655da3")
+    (property "Reference" "C90"
+      (at 358.14 182.88 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 358.14 187.96 0)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 359.105 181.61 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 358.14 185.42 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Unpolarized capacitor"
+      (at 358.14 185.42 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC Part" "C14663"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "fd493893-cc2d-47ba-88dc-52bf3845ca49"))
+    (pin "2"
+      (uuid "ae0e9414-a5a0-436d-a5d8-3385a3c080c9"))
+    (instances
+      (project "backbox-poe"
+        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
+          (reference "C90")
+          (unit 1)))))
+  (label "REGOUT"
+    (at 358.14 181.61 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "a49ff411-099a-4d96-8a7a-ec95a50ff26f"))
+  (label "GND"
+    (at 358.14 189.23 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "3b095b4a-354f-4d2e-a007-7db4230b9440"))
+  (symbol
+    (lib_id "Device:R")
+    (at 312.42 220.98 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "fc3de503-9c02-47f3-80b6-75559e0d3d81")
+    (property "Reference" "R8"
+      (at 312.42 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "5.1k"
+      (at 312.42 224.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 312.42 220.98 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 312.42 220.98 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC Part" "C23186"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (instances
+      (project "backbox-poe"
+        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
+          (reference "R8")
+          (unit 1)))))
+  (label "+3V3_PHY"
+    (at 312.42 217.17 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "7e69a495-1a2b-4f6d-b78a-c2c8babc49d6"))
+  (label "SDA"
+    (at 312.42 224.79 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "5b4c3fa6-fddb-4fef-8570-00fd71d63fc7"))
+  (symbol
+    (lib_id "Device:R")
+    (at 327.66 220.98 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "77871505-69eb-43a8-9c84-5d1baecebfd3")
+    (property "Reference" "R9"
+      (at 327.66 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "5.1k"
+      (at 327.66 224.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 327.66 220.98 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 327.66 220.98 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC Part" "C23186"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (instances
+      (project "backbox-poe"
+        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
+          (reference "R9")
+          (unit 1)))))
+  (label "+3V3_PHY"
+    (at 327.66 217.17 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "c4223842-5b93-4517-ad7b-d820a118b52b"))
+  (label "SCL"
+    (at 327.66 224.79 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "d2f091be-db14-4599-b315-f6a9fb4dfd6a"))
+  (text "REV E ADDITIONS   INTR pull-up, halo pull-down, AD3 strap, REGOUT cap, I2C pull-ups"
+    (at 302 165 0)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "670d0f95-f0f3-4724-855f-16f3c23553d1"))
+  (label "PHY_INTR"
+    (at 123.19 86.36 90)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "0397b4e1-6102-406c-9a19-0f69e94b503f"))
+  (sheet_instances
     (path "/"
       (page "1")))
 

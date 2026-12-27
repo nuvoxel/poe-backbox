@@ -4,8 +4,9 @@ Rev E is the next revision to be fabricated. Rev D was never built; the boards
 in use are Rev C. This page records the decisions for Rev E. The faults it
 fixes are described in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
 
-Status: **decisions made, design not started.** Nothing here has been drawn,
-routed or built yet.
+Status: **draft in progress.** The schematic changes are made and the parts are
+placed. Routing is partly done and the board does not yet pass its checks. Do
+not order from these files.
 
 ## Mechanical
 
@@ -15,9 +16,9 @@ routed or built yet.
 | Assembly | One side | **Two sides** |
 | 40-pin connector to the panel | Through-hole header pushed in from the back, hand-soldered on the panel side | **Surface-mount 2 × 20 header on the panel side**, 3 mm pin, 1.5 mm base (Liansheng PH-00695, LCSC C2685180) |
 | Gap between the boards | 4.45 mm, set by the panel's standoffs | **About 5.3 mm**, set by the mated connector. A spacer of about 0.9 mm goes on each standoff |
-| Network jack | Right-angle, mid-board, facing 30 mm of board | **Vertical PoE jack**, cable plugs in from behind (LINK-PP LPJD1155BDNL, LCSC C49274797) |
+| Network jack | Right-angle, mid-board, release tab trapped against the board | **Right-angle PoE jack with the release tab away from the board**, moved toward the button edge. Part not chosen yet; the draft uses Rev C's footprint as a stand-in |
 | USB-C | Fitted, but no plug can seat | **Removed.** Power is PoE, or 5 V on J7 |
-| J7 | 2 × 7 header near one end | **Same part and the same signal on each pin, turned 180° and moved toward the middle**, so the J7 breakout sits behind the board instead of hanging below it |
+| J7 | 2 × 7 header near the 40-pin edge | **Same part, orientation and pinout, moved about 12 mm toward the middle**, so the J7 breakout sits behind the board instead of hanging below it |
 
 Why the connector changed: the panel's socket is a low, closed-bottom
 surface-mount part. Passing pins through our board into it made pin length and
@@ -33,14 +34,13 @@ taller than the fully seated height, so the spacers carry the board.
 ### J7 and the breakout
 
 On Rev C the J7 breakout (r1.0, 70 × 29.5 mm) plugs on with its body running past
-the 40-pin edge. Rev E turns J7 through 180° and moves it so the same breakout
-lies wholly behind the board. Each pin keeps its signal, so the breakout works
-on both revisions; only where it ends up differs. Nothing located on Rev C's J7
-position.
+the 40-pin edge. Rev E moves J7 about 12 mm toward the middle of the board, in
+the same orientation, so the same breakout lies wholly behind the board. Each
+pin keeps its signal, so the breakout works on both revisions.
 
-The breakout then covers about 70 × 30 mm of the back, roughly 11 mm above it.
-The PoE module and the network jack are taller than that and must sit outside
-that area.
+The breakout rides about 11 mm above the back. The PoE module and the network
+jack are taller than that, so they sit in a strip along the button edge, clear
+of it.
 
 ### Keep clear on the panel side
 
@@ -62,8 +62,9 @@ Must fix:
    starts in loopback and a managed switch can shut the port.
 2. **Halo data pull-down.** 10 k on HALO_DIN_3V3 at U3, so the LEDs stay dark
    when no panel is fitted.
-3. **PHY address straps.** PHY_AD0 and PHY_AD3 get their own 10 k to ground, so
-   the address no longer depends on the jack LEDs.
+3. **PHY address strap.** PHY_AD3 gets its own 10 k to ground, and the yellow
+   jack LED is rewired from that pin to ground, so the address no longer depends
+   on the LED. PHY_AD0 already has its pull-up.
 4. **Jack LED resistors** 1 k → 470 Ω.
 5. **REGOUT decoupling.** 100 nF beside U1 pin 8.
 6. **I2C pull-ups** on the main SDA and SCL.
