@@ -43,8 +43,9 @@ side. Four M2.5 holes at 92.0 × 50.0 mm match the panel's standoffs.
 |---|---|
 | `backbox-poe.kicad_pro` / `.kicad_sch` / `.kicad_pcb` | The KiCad project |
 | `jlclib.*`, `backbox-poe.kicad_sym` | Project symbols and footprints |
-| `fab/` | Rev D gerbers, BOM and placement file, in JLCPCB's format |
+| `fab/` | Rev D gerbers, BOM and placement file, in JLCPCB's format. The gerbers were checked against the board file on 2026-12-26 and match it |
 | `cad/` | Board outline as DXF |
+| `docs/schematic.pdf` | The schematic, for reading without KiCad |
 | `docs/PINOUT.md` | J1, J6 and J7, pin by pin |
 | `docs/KNOWN-ISSUES.md` | Faults found on Rev C, and what Rev E changes |
 | `docs/BRINGUP.md` | How to test a new board safely |

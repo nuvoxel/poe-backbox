@@ -4,6 +4,14 @@
   (generator_version "10.0")
   (uuid "4502b570-2af9-4f85-9579-2fdddb4489ca")
   (paper "A3")
+  (title_block
+    (title "NuVoxel PoE Backbox")
+    (date "2026-08-25")
+    (rev "D")
+    (company "NuVoxel")
+    (comment 1 "Apache-2.0. github.com/nuvoxel/poe-backbox")
+    (comment 2 "Rev D was never fabricated. Read docs/KNOWN-ISSUES.md before ordering.")
+  )
 
   (lib_symbols
     (symbol "jlclib:TYPE-C-31-M-12"

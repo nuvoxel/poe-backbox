@@ -7,6 +7,14 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "NuVoxel PoE Backbox")
+		(date "2026-08-25")
+		(rev "D")
+		(company "NuVoxel")
+		(comment 1 "Apache-2.0. github.com/nuvoxel/poe-backbox")
+		(comment 2 "Rev D was never fabricated. Read docs/KNOWN-ISSUES.md before ordering.")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" power "GND")

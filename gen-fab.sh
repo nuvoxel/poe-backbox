@@ -28,6 +28,9 @@ python3 tools/mkfab.py "fab/$P-BOM-raw.csv" "fab/$P-BOM.csv" \
                        "fab/$P-CPL-raw.csv" "fab/$P-CPL.csv"
 rm -f "fab/$P-BOM-raw.csv" "fab/$P-CPL-raw.csv"
 
+# The schematic as a PDF, for anyone without KiCad.
+"$K" sch export pdf -o docs/schematic.pdf "$P.kicad_sch"
+
 "$K" pcb render --side top    --background opaque --quality high -w 1600 -h 1000 -o docs/render-top.png   "$P.kicad_pcb"
 "$K" pcb render --side bottom --background opaque --quality high -w 1600 -h 1000 -o docs/render-bottom.png "$P.kicad_pcb"
 
