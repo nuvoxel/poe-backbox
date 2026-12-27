@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Regenerate the JLC fab package. Run from this directory:  ./gen-fab.sh
 #
-# Board is 4-layer (rev-C/D): F.Cu / In1.Cu=GND / In2.Cu=PWR / B.Cu.
+# Board is 4-layer (rev-C/D/E; rev-E has parts on both sides): F.Cu / In1.Cu=GND / In2.Cu=PWR / B.Cu.
 # Protel extensions are kept ON so the inner layers land as .g1/.g2 with
 # Copper,L2,Inr / Copper,L3,Inr in the .gbrjob -- exporting with
 # --no-protel-ext names them GND.gbr / PWR.gbr, which is not self-describing
@@ -22,7 +22,7 @@ rm -rf fab/gerbers && mkdir -p fab/gerbers
 "$K" sch export bom --fields "Reference,Value,Footprint,LCSC Part" \
      --labels "Reference,Value,Footprint,LCSC" --group-by "" \
      -o "fab/$P-BOM-raw.csv" "$P.kicad_sch"
-"$K" pcb export pos --side back --format csv --units mm --use-drill-file-origin \
+"$K" pcb export pos --side both --format csv --units mm --use-drill-file-origin \
      --exclude-dnp -o "fab/$P-CPL-raw.csv" "$P.kicad_pcb"
 python3 tools/mkfab.py "fab/$P-BOM-raw.csv" "fab/$P-BOM.csv" \
                        "fab/$P-CPL-raw.csv" "fab/$P-CPL.csv"
@@ -31,8 +31,8 @@ rm -f "fab/$P-BOM-raw.csv" "fab/$P-CPL-raw.csv"
 # The schematic as a PDF, for anyone without KiCad.
 "$K" sch export pdf -o docs/schematic.pdf "$P.kicad_sch"
 
-"$K" pcb render --side top    --background opaque --quality high -w 1600 -h 1000 -o docs/render-top.png   "$P.kicad_pcb"
-"$K" pcb render --side bottom --background opaque --quality high -w 1600 -h 1000 -o docs/render-bottom.png "$P.kicad_pcb"
+"$K" pcb render --side top    --use-board-stackup-colors --background opaque --quality high -w 1600 -h 1000 -o docs/render-top.png   "$P.kicad_pcb"
+"$K" pcb render --side bottom --use-board-stackup-colors --background opaque --quality high -w 1600 -h 1000 -o docs/render-bottom.png "$P.kicad_pcb"
 
 # A schematic anyone can read without KiCad.
 "$K" sch export pdf -o docs/schematic.pdf "$P.kicad_sch"
@@ -41,7 +41,7 @@ rm -f "fab/$P-BOM-raw.csv" "fab/$P-CPL-raw.csv"
 # stale outline can't be mistaken for the current one -- the board went
 # 60.7 -> 64.0mm tall in rev-C and back to 62.3mm in rev-D (south-edge trim
 # for the case bore), and a wrong STEP would silently misfit.
-REV=revD
+REV=revE
 mkdir -p cad
 "$K" pcb export step --subst-models --no-dnp -o "cad/$P-$REV.step" "$P.kicad_pcb"
 "$K" pcb export dxf --layers Edge.Cuts --output-units mm --mode-single \

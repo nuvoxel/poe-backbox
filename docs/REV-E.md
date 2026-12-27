@@ -4,8 +4,9 @@ Rev E is the next revision to be fabricated. Rev D was never built; the boards
 in use are Rev C. This page records the decisions for Rev E. The faults it
 fixes are described in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
 
-Status: **draft, fully routed, passes the design-rule check with no errors.**
-Not yet reviewed, and no board has been made. Do not order until the open items
+Status: **draft, fully routed. The design-rule check reports no errors and no
+warnings, and the board matches the schematic.** Not yet reviewed by a person,
+and no board has been made. The files in `fab/` are this draft. Do not order until the open items
 at the end of this page are closed.
 
 ## Mechanical
@@ -15,7 +16,7 @@ at the end of this page are closed.
 | Outline | 102.5 × 64.0 (C), 102.5 × 62.3 (D) | **102.5 × 60.0 mm**, the same as the Waveshare panel, on the same four holes |
 | Assembly | One side | **Two sides** |
 | 40-pin connector to the panel | Through-hole header pushed in from the back, hand-soldered on the panel side | **Surface-mount 2 × 20 header on the panel side**, 3 mm pin, 1.5 mm base (Liansheng PH-00695, LCSC C2685180) |
-| Gap between the boards | 4.45 mm, set by the panel's standoffs | **About 5.3 mm**, set by the mated connector. A spacer of about 0.9 mm goes on each standoff |
+| Gap between the boards | 4.45 mm, set by the panel's standoffs | **5.6 to 6.0 mm**, set by a 1.5 mm spacer on each standoff. The panel's speaker stands 5.5 mm off the panel and has to fit under our board |
 | Network jack | Right-angle, mid-board, release tab trapped against the board | **HanRun HR873168AE** (LCSC C19724783): right-angle, release tab away from the board, 10/100, PoE+. It brings out the raw PoE pairs, so two MB10F bridge rectifiers (LCSC C108823) sit between it and the PoE module, on the panel side |
 | USB-C | Fitted, but no plug can seat | **Removed.** Power is PoE, or 5 V on J7 |
 | J7 | 2 × 7 header near the 40-pin edge | **Same part, orientation and pinout, moved about 12 mm toward the middle**, so the J7 breakout sits behind the board instead of hanging below it |
@@ -27,9 +28,18 @@ matching surface-mount header keeps pins and solder out of the gap, and spacers
 set the height. With no header holes along that edge, the halo LEDs can sit over
 the header on the back, which is what lets the outline shrink to the panel's.
 
-The spacer height is from datasheet figures (3.8 mm socket, 1.5 mm header base)
-and still needs checking with calipers on a real panel. Size it a few tenths
-taller than the fully seated height, so the spacers carry the board.
+The speaker sets the gap. It is 3.8 mm thick and sits on the parts beside the
+panel's USB-C ports, so its top is about 5.5 mm above the panel (measured). The
+header would seat fully at a 5.3 mm gap, which is 0.2 mm too little. With
+1.5 mm spacers on standoffs of 4.10 to 4.45 mm the gap is 5.6 to 5.95 mm. The
+header then stops 0.3 to 0.65 mm short of fully seated, leaving 2.35 to 2.7 mm
+of each 3 mm pin in the socket. Whether that is enough contact has to be tried
+on a real panel. A header with a 2 mm base and the same 3 mm pin would seat
+fully at this gap, if one is in stock.
+
+The header's outer row of leads ends level with the board edge, because the
+panel's socket is 4 mm from its own edge. The outer pads stop 0.3 mm short of
+the edge, so those leads get a heel fillet and no toe fillet.
 
 ### J7 and the breakout
 
@@ -88,7 +98,11 @@ hold the cost. None of the Rev C faults needs them.
 
 ## Still to measure or confirm
 
-- Socket height and standoff height on one panel, for the spacer.
-- The speaker's thickness. About 4.3 mm fits under the board at this gap.
-- The new jack's footprint against its datasheet drawing, hole by hole, and the
-  bridge rectifier's pin numbering against its datasheet.
+- Socket height and standoff height on one panel, and a trial fit of the
+  header at the spaced-out gap.
+- JLC's jack and bridge rectifier footprints against the makers' drawings. They
+  are JLC's own library parts and have not been checked independently.
+- Which jack pin is plus and which is minus on each Ethernet pair, and the
+  yellow jack LED's wiring, against the datasheets.
+- Part rotations in JLC's placement preview, for the jack, the header and the
+  bridge rectifiers.

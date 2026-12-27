@@ -13492,7 +13492,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Footprint" "jlclib:PinHeader_2x20_backmount"
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
       (at 383.54 176.53 0)
       (hide yes)
       (show_name no)
