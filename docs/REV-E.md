@@ -4,9 +4,9 @@ Rev E is the next revision to be fabricated. Rev D was never built; the boards
 in use are Rev C. This page records the decisions for Rev E. The faults it
 fixes are described in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
 
-Status: **draft in progress.** The schematic changes are made and the parts are
-placed. Routing is partly done and the board does not yet pass its checks. Do
-not order from these files.
+Status: **draft, fully routed, passes the design-rule check with no errors.**
+Not yet reviewed, and no board has been made. Do not order until the open items
+at the end of this page are closed.
 
 ## Mechanical
 
@@ -16,7 +16,7 @@ not order from these files.
 | Assembly | One side | **Two sides** |
 | 40-pin connector to the panel | Through-hole header pushed in from the back, hand-soldered on the panel side | **Surface-mount 2 × 20 header on the panel side**, 3 mm pin, 1.5 mm base (Liansheng PH-00695, LCSC C2685180) |
 | Gap between the boards | 4.45 mm, set by the panel's standoffs | **About 5.3 mm**, set by the mated connector. A spacer of about 0.9 mm goes on each standoff |
-| Network jack | Right-angle, mid-board, release tab trapped against the board | **HanRun HR873168AE** (LCSC C19724783): right-angle, release tab away from the board, 10/100, PoE+. It brings out the raw PoE pairs, so two MB10F bridge rectifiers (LCSC C108823) sit between it and the PoE module |
+| Network jack | Right-angle, mid-board, release tab trapped against the board | **HanRun HR873168AE** (LCSC C19724783): right-angle, release tab away from the board, 10/100, PoE+. It brings out the raw PoE pairs, so two MB10F bridge rectifiers (LCSC C108823) sit between it and the PoE module, on the panel side |
 | USB-C | Fitted, but no plug can seat | **Removed.** Power is PoE, or 5 V on J7 |
 | J7 | 2 × 7 header near the 40-pin edge | **Same part, orientation and pinout, moved about 12 mm toward the middle**, so the J7 breakout sits behind the board instead of hanging below it |
 
