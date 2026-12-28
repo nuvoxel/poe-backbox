@@ -1,7 +1,7 @@
 name,quantity,url,note
 MB10F bridge rectifier,2,https://www.lcsc.com/product-detail/C108823.html,"BR1, BR2; LCSC C108823"
 "22 pF capacitor, 0603",2,https://www.lcsc.com/product-detail/C1653.html,"C1, C2; LCSC C1653"
-"100 nF capacitor, 0603",22,https://www.lcsc.com/product-detail/C14663.html,"C3, C4, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C51, C52, C69, C84, C85, C88, C89, C90; LCSC C14663"
+"100 nF capacitor, 0603",24,https://www.lcsc.com/product-detail/C14663.html,"C3, C4, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23, C51, C52, C69, C84, C85, C88, C89, C90, C91, C92; LCSC C14663"
 "10 µF capacitor, 0603",5,https://www.lcsc.com/product-detail/C96446.html,"C5, C6, C8, C9, C70; LCSC C96446"
 "100 µF capacitor, 1206",5,https://www.lcsc.com/product-detail/C15008.html,"C7, C11, C81, C86, C87; LCSC C15008"
 "22 µF capacitor, 0805",1,https://www.lcsc.com/product-detail/C45783.html,C76; LCSC C45783

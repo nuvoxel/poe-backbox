@@ -12035,6 +12035,140 @@
   (label "GND" (at 182.88 135.89 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "720463f0-6a2a-4a2e-ac2b-f33804662896"))
   (symbol
     (lib_id "Device:C")
+    (at 151.13 29.21 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "558f135e-2882-402a-9dd8-af0e8535aa80")
+    (property "Reference" "C91"
+      (at 137.92 25.04 90)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n U1.14"
+      (at 152.20 25.04 90)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 151.13 29.21 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 151.13 29.21 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Unpolarized capacitor"
+      (at 151.13 29.21 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC Part" "C14663"
+      (at 151.13 29.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "2cee7898-f6c2-454b-9320-832dbf139793"))
+    (pin "2"
+      (uuid "390866bb-932b-4bfa-a098-d723f59dbc01"))
+    (instances
+      (project "backbox-poe"
+        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
+          (reference "C91")
+          (unit 1)))))
+  (wire (pts (xy 147.32 29.21) (xy 144.78 29.21)) (stroke (width 0) (type default)) (uuid "fbea159f-f63d-44f4-884d-a829bf3149eb"))
+  (label "+3V3_PHY" (at 144.78 29.21 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "5796ae65-23dc-47d1-b81a-68f890804a25"))
+  (wire (pts (xy 154.94 29.21) (xy 157.48 29.21)) (stroke (width 0) (type default)) (uuid "61963081-d051-4345-afcd-30574137d116"))
+  (label "GND" (at 157.48 29.21 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b0b802bc-4dfd-4ae1-b566-2bb20988da2a"))
+  (symbol
+    (lib_id "Device:C")
+    (at 151.13 36.83 90)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "734ebaf0-2882-468b-b1e6-de086dcf58f0")
+    (property "Reference" "C92"
+      (at 137.92 32.66 90)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n U1.36"
+      (at 152.20 32.66 90)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 151.13 36.83 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 151.13 36.83 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Unpolarized capacitor"
+      (at 151.13 36.83 0)
+      (hide yes)
+      (show_name no)
+      (do_not_autoplace no)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC Part" "C14663"
+      (at 151.13 36.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid "e79621f9-3de5-48f7-8642-6379465b4051"))
+    (pin "2"
+      (uuid "f0dfee61-93ba-4145-a90a-eae1e113525e"))
+    (instances
+      (project "backbox-poe"
+        (path "/4502b570-2af9-4f85-9579-2fdddb4489ca"
+          (reference "C92")
+          (unit 1)))))
+  (wire (pts (xy 147.32 36.83) (xy 144.78 36.83)) (stroke (width 0) (type default)) (uuid "6089c76d-00c1-4289-90e5-02052bf985d8"))
+  (label "+3V3_PHY" (at 144.78 36.83 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fdc7d0a8-57d6-4638-b92e-37e116292d86"))
+  (wire (pts (xy 154.94 36.83) (xy 157.48 36.83)) (stroke (width 0) (type default)) (uuid "4e825484-598b-4069-a4fd-1fe54e5665a4"))
+  (label "GND" (at 157.48 36.83 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b9b75f58-849a-4bda-80a1-58048aad425c"))
+  (symbol
+    (lib_id "Device:C")
     (at 176.53 143.51 90)
     (unit 1)
     (in_bom yes)
