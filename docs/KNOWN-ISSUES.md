@@ -85,5 +85,5 @@ which overheats M1.
 ## Reported since
 
 - **PHY supply decoupling** ([issue 4](https://github.com/nuvoxel/poe-backbox/issues/4)).
-  U1's 3.3 V pins 14 and 36 have no capacitor nearby. This is also true of the
-  Rev E draft: the nearest is C4, 21 mm from pin 14 and 14 mm from pin 36.
+  U1's 3.3 V pins 14 and 36 have no capacitor nearby. The Rev E draft adds one
+  at each: C91 and C92.

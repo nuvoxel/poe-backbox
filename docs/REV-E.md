@@ -90,6 +90,10 @@ Must fix:
    on the LED. PHY_AD0 already has its pull-up.
 4. **Jack LED resistors** 1 k → 470 Ω.
 5. **REGOUT decoupling.** 100 nF beside U1 pin 8.
+   **3.3 V decoupling** too: C91 (100 nF) across U1 pins 14 and 17, and C92
+   beside pin 36, each under 2 mm from its pin. The nearest was C4, 21 mm and
+   14 mm away ([issue 4](https://github.com/nuvoxel/poe-backbox/issues/4)). To
+   make room, R3 moved and the 50 MHz clock now runs between C91's pads.
 6. **I2C pull-ups** on the main SDA and SCL.
 
 Nothing else is added. A current monitor (INA219), a temperature and humidity
@@ -108,7 +112,9 @@ hold the cost. None of the Rev C faults needs them.
   but not re-checked in the preview.
 - JLC's quote for 10 boards on 2026-12-27, black, assembled both sides, with
   flying-probe test: $41.90 boards + $287.59 assembly = $329.49 before
-  shipping, duty and tax. All 25 part lines matched and were in stock.
+  shipping, duty and tax. All 25 part lines matched and were in stock. That
+  quote is from before C91 and C92 were added, so upload the current files and
+  get a new one.
 
 ## Checked against the datasheets
 
@@ -144,14 +150,8 @@ jack on the wrong side of the board.
 
 ## Still to measure or confirm
 
+- The renders in `docs/` were made before C91 and C92 were added and R3 moved.
 - Socket height and standoff height on one panel, and a trial fit of the
   header at the spaced-out gap.
 - Part rotations in JLC's placement preview, for the jack, the header and the
   bridge rectifiers.
-
-## Still to change
-
-- **100 nF beside U1 pins 14 and 36.** Both are on +3V3_PHY and the nearest
-  capacitor is C4, 21 mm and 14 mm away. Reported on Rev D in
-  [issue 4](https://github.com/nuvoxel/poe-backbox/issues/4) and measured in this
-  draft's board file.
