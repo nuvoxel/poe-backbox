@@ -5,7 +5,7 @@ A carrier board that adds PoE power, wired Ethernet and a 24-LED halo to the
 It plugs onto the panel's 40-pin back header, so one network cable runs the
 whole thing. Designed in KiCad 10.
 
-![Component side](docs/render-bottom.png)
+![Rev E, component side (render)](docs/render-bottom.png)
 
 > [!NOTE]
 > The files here are **Rev E**, ready to send to a board maker. None has been
@@ -14,6 +14,10 @@ whole thing. Designed in KiCad 10.
 > your first board with [docs/BRINGUP.md](docs/BRINGUP.md). The boards in use and
 > in the shop's stock are Rev C, built and tested; what to know about them is in
 > [docs/KNOWN-ISSUES.md](docs/KNOWN-ISSUES.md).
+
+| Rev C, built | Rev C on the back of the panel, halo lit |
+|---|---|
+| ![A built Rev C board, component side](docs/rev-c-board.jpg) | ![A Rev C board plugged onto the panel, with its side lights on](docs/rev-c-on-panel.jpg) |
 
 ## Buy one built
 
