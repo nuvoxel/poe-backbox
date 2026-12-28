@@ -1,9 +1,8 @@
 # Known issues and Rev E changes
 
 Found while bringing up Rev C in September 2026. They apply to **Rev C**, the
-boards in use, and to Rev D, which changed only the outline. The files in this
-repository are now the Rev E draft, which is meant to fix them;
-[REV-E.md](REV-E.md) says what it actually does, and where it differs from the
+boards in use. The files in this repository are Rev E, which is meant to fix
+them; [REV-E.md](REV-E.md) says what it actually does, and where it differs from the
 suggestions below.
 
 ## Must fix
@@ -85,5 +84,5 @@ which overheats M1.
 ## Reported since
 
 - **PHY supply decoupling** ([issue 4](https://github.com/nuvoxel/poe-backbox/issues/4)).
-  U1's 3.3 V pins 14 and 36 have no capacitor nearby. The Rev E draft adds one
+  U1's 3.3 V pins 14 and 36 have no capacitor nearby. Rev E adds one
   at each: C91 and C92.
