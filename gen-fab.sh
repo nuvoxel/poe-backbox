@@ -39,8 +39,8 @@ rm -f "fab/$P-BOM-raw.csv" "fab/$P-CPL-raw.csv"
 
 # Mechanical hand-off for case design. REV is baked into the filenames so a
 # stale outline can't be mistaken for the current one -- the board went
-# 60.7 -> 64.0mm tall in rev-C and back to 62.3mm in rev-D (south-edge trim
-# for the case bore), and a wrong STEP would silently misfit.
+# 60.7 -> 64.0mm tall in rev-C and 60.0mm in rev-E, and a wrong STEP would
+# silently misfit.
 REV=revE
 mkdir -p cad
 "$K" pcb export step --subst-models --no-dnp -o "cad/$P-$REV.step" "$P.kicad_pcb"

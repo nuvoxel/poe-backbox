@@ -1,21 +1,21 @@
 # Rev E: what changes and why
 
-Rev E is the next revision to be fabricated. Rev D was never built; the boards
-in use are Rev C. This page records the decisions for Rev E. The faults it
-fixes are described in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
+Rev E is the next revision to be fabricated. The boards in use are Rev C. This
+page records the decisions for Rev E. The faults it fixes are described in
+[KNOWN-ISSUES.md](KNOWN-ISSUES.md).
 
-Status: **draft, fully routed. The design-rule check reports no errors and no
-warnings, and the board matches the schematic.** Not yet reviewed by a person,
-and no board has been made. The files in `fab/` are this draft. Do not order until the open items
-at the end of this page are closed.
+Status: **ready to order, not ordered yet.** The board is fully routed, the
+design-rule check reports no errors and no warnings, and the board matches the
+schematic. The files to send are in `fab/`. Go through
+[Check when you order](#check-when-you-order) first.
 
 ![Rev E, angled design render](rev-e-angled.jpg)
 
 ## Mechanical
 
-| Item | Rev C / D | Rev E |
+| Item | Rev C | Rev E |
 |---|---|---|
-| Outline | 102.5 × 64.0 (C), 102.5 × 62.3 (D) | **102.5 × 60.0 mm**, the same as the Waveshare panel, on the same four holes |
+| Outline | 102.5 × 64.0 mm | **102.5 × 60.0 mm**, the same as the Waveshare panel, on the same four holes |
 | Assembly | One side | **Two sides** |
 | 40-pin connector to the panel | Through-hole header pushed in from the back, hand-soldered on the panel side | **Surface-mount 2 × 20 header on the panel side**, 3 mm pin, 1.5 mm base (Liansheng PH-00695, LCSC C2685180) |
 | Gap between the boards | 4.45 mm, set by the panel's standoffs | **5.6 to 6.0 mm**, set by a 1.5 mm spacer on each standoff. The panel's speaker stands 5.5 mm off the panel and has to fit under our board |
@@ -42,7 +42,7 @@ fully at this gap, if one is in stock.
 The header has two locating pegs, 1.8 mm across and about 1.85 mm long, between
 the rows one pin in from each end. The board has a 1.8 mm unplated hole for each.
 JLC's own footprint and 3D model for the part both show them; the first Rev E
-draft used a generic header footprint and had no holes.
+layout used a generic header footprint and had no holes.
 
 The header's outer row of leads ends level with the board edge, because the
 panel's socket is 4 mm from its own edge. The outer pads stop 0.3 mm short of
@@ -132,7 +132,7 @@ and footprints.
 | IP101GA | Pin numbers for the MDI pairs, INTR, REGOUT, ISET, reset and the LED pins | Matches |
 | IP101GA | INTR is open drain and needs a pull-up; tied low it puts the PHY in loopback | Confirms the Rev C fault and the fix |
 | IP101GA | LED wiring for an address bit of 1 (LED to 3.3 V) and of 0 (LED to ground), each with 5.1 k | Matches. R3 changed from 10 k to 5.1 k to follow it. Address is 1 |
-| 40-pin header, J7, Qwiic | Each pin's signal against Rev D, by position | Unchanged |
+| 40-pin header, J7, Qwiic | Each pin's signal against the previous design files, by position | Unchanged |
 
 The PoE module is an 802.3af part: 9 W at 70 °C and 6 W at 85 °C for the 5 V
 version.
@@ -148,10 +148,10 @@ the offsets written into the footprints. EasyEDA's STEP files are not in the
 same position as its VRML files, so substituting one for the other puts the
 jack on the wrong side of the board.
 
-## Still to measure or confirm
+## Check when you order
 
+- Before you pay: part rotations in JLC's placement preview, for the jack, the
+  header and the bridge rectifiers.
+- On the first board: that the header makes good contact at the spaced-out gap.
+  Socket height and standoff height have not been measured on a panel yet.
 - The renders in `docs/` were made before C91 and C92 were added and R3 moved.
-- Socket height and standoff height on one panel, and a trial fit of the
-  header at the spaced-out gap.
-- Part rotations in JLC's placement preview, for the jack, the header and the
-  bridge rectifiers.

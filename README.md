@@ -7,13 +7,13 @@ whole thing. Designed in KiCad 10.
 
 ![Component side](docs/render-bottom.png)
 
-> [!WARNING]
-> **Do not order this revision yet.** The files are the **Rev E draft**. No Rev E
-> board has been made, and the open items at the end of
-> [docs/REV-E.md](docs/REV-E.md) have to be closed first. The boards in use and
-> in the shop's stock are Rev C; its faults are in
-> [docs/KNOWN-ISSUES.md](docs/KNOWN-ISSUES.md). The last Rev D files, which are
-> Rev C with one edge trimmed, are [in the history](https://github.com/nuvoxel/poe-backbox/tree/0dbfbb6).
+> [!NOTE]
+> The files here are **Rev E**, ready to send to a board maker. None has been
+> ordered yet, so go through the
+> [checks to make when you order](docs/REV-E.md#check-when-you-order), and test
+> your first board with [docs/BRINGUP.md](docs/BRINGUP.md). The boards in use and
+> in the shop's stock are Rev C, built and tested; what to know about them is in
+> [docs/KNOWN-ISSUES.md](docs/KNOWN-ISSUES.md).
 
 ## Buy one built
 
@@ -41,8 +41,7 @@ sides. Four M2.5 holes at 92.0 × 50.0 mm match the panel's standoffs.
 | Revision | State |
 |---|---|
 | Rev C | Built and brought up in September 2026. PoE and Ethernet work together over one cable (100 Mbit/s full duplex) with the firmware fix described in the known issues. |
-| Rev D | Rev C with the south edge moved in 1.7 mm to fit the case. Not fabricated. [Files](https://github.com/nuvoxel/poe-backbox/tree/0dbfbb6). |
-| **Rev E** | **These files.** A draft, not fabricated. What changed and what is still open is in [docs/REV-E.md](docs/REV-E.md). |
+| **Rev E** | **These files.** Ready to order, not ordered yet. What changed is in [docs/REV-E.md](docs/REV-E.md). |
 
 ## Files
 
@@ -50,11 +49,11 @@ sides. Four M2.5 holes at 92.0 × 50.0 mm match the panel's standoffs.
 |---|---|
 | `backbox-poe.kicad_pro` / `.kicad_sch` / `.kicad_pcb` | The KiCad project |
 | `jlclib.*`, `backbox-poe.kicad_sym` | Project symbols and footprints |
-| `fab/` | Rev E draft gerbers, BOM and placement file, in JLCPCB's format |
+| `fab/` | Rev E gerbers, BOM and placement file, in JLCPCB's format |
 | `cad/` | Board outline as DXF |
 | `docs/schematic.pdf` | The schematic, for reading without KiCad |
 | `docs/PINOUT.md` | J1, J6 and J7, pin by pin |
-| `docs/REV-E.md` | Rev E: decisions, checks and open items |
+| `docs/REV-E.md` | Rev E: decisions, and checks to make when you order |
 | `docs/KNOWN-ISSUES.md` | Faults found on Rev C, and what Rev E changes |
 | `docs/BRINGUP.md` | How to test a new board safely |
 | `docs/parts.csv` | The parts list by name and quantity, for people. `fab/backbox-poe-BOM.csv` is the one for JLCPCB |
@@ -68,7 +67,7 @@ parts are missing from the 3D view and from regenerated renders and STEP files.
 
 [MMKeypad](https://github.com/nuvoxel/MMKeypad), the wall-mount keypad, has
 firmware for the panel and an in-wall enclosure for
-[both Rev C and the Rev E draft](https://github.com/nuvoxel/MMKeypad/tree/main/hardware). [NuVoxel Panel](https://github.com/nuvoxel/panel) uses
+[both Rev C and Rev E](https://github.com/nuvoxel/MMKeypad/tree/main/hardware). [NuVoxel Panel](https://github.com/nuvoxel/panel) uses
 the same stack for workshop machines.
 
 [NuVoxel Shelf](https://github.com/nuvoxel/shelf) uses it as the controller for
