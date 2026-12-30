@@ -74,7 +74,7 @@ firmware for the panel and an in-wall enclosure for
 [both Rev C and Rev E](https://github.com/nuvoxel/MMKeypad/tree/main/hardware). [NuVoxel Panel](https://github.com/nuvoxel/panel) uses
 the same stack for workshop machines.
 
-[NuVoxel Shelf](https://github.com/nuvoxel/shelf) uses it as the controller for
+[NuVoxel Shelf](https://github.com/nuvoxel/panel/tree/main/hardware/shelf) uses it as the controller for
 a smart filament rack. The J7 breakout, which takes in 5 V and has the sockets
 for the rack's bays and lights, belongs to that project.
 
